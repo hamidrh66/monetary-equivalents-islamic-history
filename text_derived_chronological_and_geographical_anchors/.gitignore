@@ -1,0 +1,23 @@
+# Local secrets and environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local corpus data and generated research runs
+input_corpus.json
+data/
+runs/
+requests/
+outputs/
+batch_error_files/
+audit/
+manifest.json
+request_map.json
+local_results.json
+updated_dataset*.json
+batch_*.jsonl

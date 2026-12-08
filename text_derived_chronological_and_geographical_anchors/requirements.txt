@@ -1,0 +1,5 @@
+# Direct third-party Python dependencies of the supplied notebook.
+# Historical package versions were not recorded; no lockfile is claimed.
+openai
+tiktoken
+pandas

@@ -19,7 +19,8 @@ information from Arabic historical and biographical texts.
 
 | Folder | Description |
 |------|-------------|
-| `monetary_data_extraction_from_Arabic_historical_texts/` | Pipeline for extracting structured monetary information from Arabic historical texts using large language models and JSON schema validation |
+| `monetary_data_extraction_from_Arabic_historical_texts/` | Pipeline for extracting structured monetary information from Arabic historical texts using large language models and JSON schema validation
+| `text_derived_chronological_and_geographical_anchors/` | Pipeline for identifying chronological and geographical anchors for monetary references using textual and hierarchical contextual evidence (Section 2.3.1) |
 
 
 
