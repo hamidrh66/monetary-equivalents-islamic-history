@@ -4,7 +4,7 @@ This directory contains selected examples from the corpus used in Section 2.3.1 
 
 ## Files
 
-- `example_input.json`: Selected Monetary Information Units (MIUs) from the research corpus before contextual chronological and geographical enrichment.
+- `example_input.json`: Selected corpus passages (MIUs) and their monetary records before chronological and geographical enrichment.
 - `example_expected_output.json`: The corresponding enriched records, including the assigned chronological and geographical anchors, evidence types, evidence quotations, and review flags.
 
 ## Usage
@@ -21,7 +21,7 @@ The examples constitute a small subset of the research corpus and are not intend
 
 ## Sources and License
 
-The Arabic texts are derived from the OpenITI corpus.
+The example texts are selected from the research corpus assembled for the dissertation.
 The original corpus identifiers are retained in the example files.
 
 The MIT license of this repository applies to the software.

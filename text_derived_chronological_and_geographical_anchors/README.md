@@ -4,7 +4,7 @@
 
 ## Dissertation Context
 
-This software was developed as part of the PhD dissertation:
+This software accompanies the following PhD dissertation.
 
 **Hamid Reza Hakimi**  
 University of Hamburg  
@@ -46,14 +46,14 @@ text_derived_chronological_and_geographical_anchors/
 ├── .gitignore
 ├── code/
 │   ├── monetary_time_place_openai_batch_colab_github.ipynb
-│   └── [companion Python script, .py]
+│   └── monetary_time_place_openai_batch_github.py
 └── examples/
     ├── README.md
     ├── example_input.json
     └── example_expected_output.json
 ```
 
-The notebook is the Google Colab/GitHub release of the research workflow. The companion Python version is intended to be placed in `code/` alongside it. Configuration, prompt, and response schema are embedded in the code rather than maintained in separate configuration files. The examples are selected from the dissertation corpus and demonstrate the input and output structures of the chronological and geographical anchoring procedure. The full dissertation corpus, API credentials, raw Batch API files, and research-run outputs are not distributed in this component.
+The `code/` folder contains the Google Colab notebook and companion Python script. Configuration settings, the extraction prompt, and the response schema are embedded in the code. The example input and output files contain selected passages and monetary records from the research corpus assembled for the dissertation, illustrating the data before and after chronological and geographical enrichment.
 
 ## Requirements
 
@@ -74,26 +74,24 @@ The exact package versions used in the historical research environment are not r
 
 ## Input data
 
-Supply a UTF-8 JSON object (dictionary), keyed by MIU identifiers. Within each MIU, the relevant structure is:
+Supply a UTF-8 JSON object (dictionary), keyed by MIU identifiers. Each MIU represents a textual unit that can contain several monetary references.
 
-```json
-{
-  "example_miu_001": {
-    "head": {"h1": "أخبار التجار"},
-    "txt": "وفي سنة خمسين وثلاثمائة دخل التاجر بغداد، فأقام بها ودفع إلى الكاتب عشرة دراهم أجرة نسخ الكتاب.",
-    "ann": {
-      "monetary_info": [
-        {
-          "exact_phrase_in_text_Arabic": "دفع إلى الكاتب عشرة دراهم",
-          "year_of_transaction_Arabic": "null",
-          "year_of_transaction_in_digits": "null",
-          "location_of_transaction_Arabic": "null"
-        }
-      ]
-    }
-  }
-}
-```
+| Field within each MIU | Content |
+| --- | --- |
+| `txt` | Complete Arabic passage |
+| `head` | Hierarchical headings, using keys such as `h1`, `h2`, and `h3` |
+| `ann.monetary_info` | List of previously extracted monetary records |
+
+Each monetary record includes the phrase identifying the transaction and its existing date and place fields.
+
+| Field within a monetary record | Content |
+| --- | --- |
+| `exact_phrase_in_text_Arabic` | Monetary phrase in the passage |
+| `year_of_transaction_Arabic` | Existing explicit Arabic year expression, or a missing value |
+| `year_of_transaction_in_digits` | Existing numeric year, or a missing value |
+| `location_of_transaction_Arabic` | Existing explicit location, or a missing value |
+
+The sample input contains records selected from the dissertation research corpus. [View the example input](examples/example_input.json).
 
 `txt` should contain the complete MIU, not just the monetary phrase. `head` is a dictionary of hierarchical headings; only keys of the form `h1`, `h2`, etc. with non-missing values are sent to the model. Include the monetary information from the preceding extraction stage, especially the exact monetary phrase and relevant contextual fields. The workflow identifies items by their top-level MIU key and their zero-based index in `ann.monetary_info`; it does not depend on a separate monetary-item identifier.
 
@@ -163,7 +161,7 @@ The run directory also contains:
 | `audit/retry_requests.jsonl` | Original grouped requests associated with unvalidated dimensions; not automatically submitted |
 | `audit/oversized_items.json` | Items exceeding the configured token cap, if recorded |
 
-A validated `none` result is a legitimate completed outcome, so a complete output can still contain missing historical anchors. A `conflict_review` result remains flagged, and a technical failure or missing response is a distinct unresolved dimension. Review the partial output and audit reports when no complete dataset is written. Some CSV reports are absent when there are no corresponding rows. The example expected output illustrates the merged structure, not the raw model response or an archived API run.
+A validated `none` result is a legitimate completed outcome, so a complete output can still contain missing historical anchors. A `conflict_review` result remains flagged, and a technical failure or missing response is a distinct unresolved dimension. Review the partial output and audit reports when no complete dataset is written. Some CSV reports are absent when there are no corresponding rows. The example output contains the enriched monetary records corresponding to the sample inputs. [View the example output](examples/example_expected_output.json).
 
 ## Research results and limitations
 
@@ -179,14 +177,16 @@ The research section reports two incorrect chronological assignments among 1,000
 
 ## Citation
 
-See [`CITATION.cff`](CITATION.cff) for citation metadata for this component. For a dissertation or other publication, cite the Zenodo version DOI of the archived repository release that actually contains this folder, and identify Section 2.3.1 or the component path as appropriate.
+This workflow accompanies Section 2.3.1 and is included in repository release v1.1.0, published on 8 December 2026. Cite the archived repository release and identify the folder `text_derived_chronological_and_geographical_anchors`.
 
-The DOI badge above links to the repository-wide concept DOI (`10.5281/zenodo.18874976`), which identifies the record series rather than a particular release. The [earlier Zenodo record (18874977)](https://zenodo.org/records/18874977) corresponds to the [repository release v1.0.0](https://github.com/hamidrh66/monetary-equivalents-islamic-history/releases/tag/v1.0.0), which does not include this component. A new version-specific DOI and release version for this component have not yet been assigned in these files.
+> Hakimi, Hamid Reza. *Code for: Monetary Equivalents in Premodern Islamic Historical and Biographical Texts (1–1000 AH / 600–1600 CE): Algorithmic Analysis into Economic History*. Version 1.1.0. Zenodo, 2026. Folder `text_derived_chronological_and_geographical_anchors` (Section 2.3.1). [https://doi.org/10.5281/zenodo.24987105](https://doi.org/10.5281/zenodo.24987105).
 
-Suggested provisional citation (replace the repository URL with the correct archived version DOI and add the release version after archiving):
+The repository concept DOI identifies the collection of releases and can be used for a general bibliography entry covering the dissertation code repository. [https://doi.org/10.5281/zenodo.18874976](https://doi.org/10.5281/zenodo.18874976).
 
-> Hakimi, Hamid Reza. *Text-derived Chronological and Geographical Anchors*. Research software accompanying Section 2.3.1 of *Monetary Equivalents in Premodern Islamic Historical and Biographical Texts (1–1000 AH / 600–1600 CE): Algorithmic Analysis into Economic History*. In *Monetary Equivalents in Islamic History*, code repository. https://github.com/hamidrh66/monetary-equivalents-islamic-history.
+Machine-readable metadata for this component includes a preferred citation to the archived repository release. [CITATION.cff](CITATION.cff).
 
 ## License
 
-MIT License. See the [root LICENSE](../LICENSE) for the applicable terms. The example Arabic passages in examples/ are selected from the research corpus. Their original source and applicable corpus licensing terms should be respected. The full source corpus is not redistributed here.
+The software is distributed under the MIT License. See the [root LICENSE](../LICENSE) for its terms.
+
+The example texts are selected from the research corpus assembled for the dissertation. The examples README describes the sample records. [Examples README](examples/README.md).

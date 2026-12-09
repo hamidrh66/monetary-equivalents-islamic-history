@@ -1,7 +1,8 @@
-# Component-level citation metadata. Update the version, date-released and DOI
-# when the parent repository release containing this component is archived.
 cff-version: 1.2.0
-message: "If you use this software, please cite this component and the archived repository release that contains it."
+message: >-
+  Please cite the archived repository release specified in preferred-citation
+  and identify the text_derived_chronological_and_geographical_anchors folder
+  for Section 2.3.1.
 title: "Text-derived Chronological and Geographical Anchors"
 type: software
 authors:
@@ -9,6 +10,8 @@ authors:
     given-names: "Hamid Reza"
     affiliation: "University of Hamburg"
     orcid: "https://orcid.org/0009-0007-2213-6549"
+version: "1.1.0"
+date-released: "2026-12-08"
 abstract: >-
   Research software accompanying Section 2.3.1 of the dissertation Monetary
   Equivalents in Premodern Islamic Historical and Biographical Texts
@@ -19,7 +22,8 @@ abstract: >-
   explicit values, records contextual evidence and unresolved conflicts, and
   validates and merges structured results into the original JSON corpus.
 license: MIT
-repository-code: "https://github.com/hamidrh66/monetary-equivalents-islamic-history/tree/main/text_derived_chronological_and_geographical_anchors"
+repository: "https://doi.org/10.5281/zenodo.24987105"
+repository-code: "https://github.com/hamidrh66/monetary-equivalents-islamic-history/tree/v1.1.0/text_derived_chronological_and_geographical_anchors"
 url: "https://github.com/hamidrh66/monetary-equivalents-islamic-history"
 keywords:
   - digital humanities
@@ -31,3 +35,17 @@ keywords:
   - information extraction
   - large language models
   - OpenAI Batch API
+preferred-citation:
+  type: software
+  title: "Code for: Monetary Equivalents in Premodern Islamic Historical and Biographical Texts (1–1000 AH / 600–1600 CE): Algorithmic Analysis into Economic History"
+  authors:
+    - family-names: "Hakimi"
+      given-names: "Hamid Reza"
+      affiliation: "University of Hamburg"
+      orcid: "https://orcid.org/0009-0007-2213-6549"
+  version: "1.1.0"
+  date-released: "2026-12-08"
+  doi: "10.5281/zenodo.24987105"
+  publisher:
+    name: "Zenodo"
+  repository-code: "https://github.com/hamidrh66/monetary-equivalents-islamic-history/tree/v1.1.0"
