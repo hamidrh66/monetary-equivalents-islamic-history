@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the dissertation code repository using the preferred citation
+  below and identify the chronological_and_geographical_anchoring_using_llm_knowledge
+  folder for Section 2.3.2. For an archived implementation, include the release
+  and version DOI of the archive containing this folder.
+title: "Chronological and Geographical Anchoring Using LLM Knowledge"
+type: software
+authors:
+  - family-names: "Hakimi"
+    given-names: "Hamid Reza"
+    affiliation: "University of Hamburg"
+    orcid: "https://orcid.org/0009-0007-2213-6549"
+abstract: >-
+  Research software accompanying Section 2.3.2 of the dissertation Monetary
+  Equivalents in Premodern Islamic Historical and Biographical Texts
+  (1–1000 AH / 600–1600 CE): Algorithmic Analysis into Economic History.
+  The workflow uses the OpenAI Batch API with a configurable model to infer
+  chronological and geographical anchors for monetary references whose
+  approximate values remain missing. Each run uses the supplied Arabic
+  passages and hierarchical headings, supplemented by historical and
+  geographical knowledge held by the model. It records inferred values,
+  evidence categories, source quotations, explanations, confidence scores,
+  and validation audits in the original corpus structure.
+license: MIT
+repository-code: "https://github.com/hamidrh66/monetary-equivalents-islamic-history/tree/main/chronological_and_geographical_anchoring_using_llm_knowledge"
+url: "https://github.com/hamidrh66/monetary-equivalents-islamic-history"
+keywords:
+  - digital humanities
+  - Islamic economic history
+  - classical Arabic
+  - monetary history
+  - chronological anchoring
+  - geographical anchoring
+  - historical inference
+  - large language models
+  - OpenAI Batch API
+preferred-citation:
+  type: software
+  title: "Code for: Monetary Equivalents in Premodern Islamic Historical and Biographical Texts (1–1000 AH / 600–1600 CE): Algorithmic Analysis into Economic History"
+  authors:
+    - family-names: "Hakimi"
+      given-names: "Hamid Reza"
+      affiliation: "University of Hamburg"
+      orcid: "https://orcid.org/0009-0007-2213-6549"
+  repository-code: "https://github.com/hamidrh66/monetary-equivalents-islamic-history"
+  url: "https://github.com/hamidrh66/monetary-equivalents-islamic-history"

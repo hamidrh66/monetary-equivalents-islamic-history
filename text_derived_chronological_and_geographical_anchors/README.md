@@ -109,7 +109,7 @@ The code treats JSON nulls, empty strings, and strings such as `"null"`, `"none"
 
 Use a new `RUN_ID` for a new input, prompt, or configuration. To resume an existing run, reuse its `RUN_ID`, input, configuration and working directory. The manifest checks input, prompt and response-schema hashes and selected configuration settings; do not change other settings mid-run. Use `MAX_OBJECTS` for a pilot and a separate run ID for the full corpus. In pilot mode, records outside the selected prefix are retained without being processed.
 
-### Research configuration
+### Default configuration
 
 | Setting | Value in the supplied notebook |
 | --- | --- |
@@ -162,18 +162,6 @@ The run directory also contains:
 | `audit/oversized_items.json` | Items exceeding the configured token cap, if recorded |
 
 A validated `none` result is a legitimate completed outcome, so a complete output can still contain missing historical anchors. A `conflict_review` result remains flagged, and a technical failure or missing response is a distinct unresolved dimension. Review the partial output and audit reports when no complete dataset is written. Some CSV reports are absent when there are no corresponding rows. The example output contains the enriched monetary records corresponding to the sample inputs. [View the example output](examples/example_expected_output.json).
-
-## Research results and limitations
-
-Section 2.3.1 reports the following coverage of the 68,182 monetary records in the dissertation corpus (including retained explicit values):
-
-| Metadata available | Initial extraction | After contextual enrichment |
-| --- | ---: | ---: |
-| Chronological anchor | 7,035 (10.3%) | 45,461 (66.7%) |
-| Geographical anchor | 29,357 (43.1%) | 48,953 (71.8%) |
-| Both anchors | 4,714 (6.9%) | 34,934 (51.2%) |
-
-The research section reports two incorrect chronological assignments among 1,000 examined records (500 reviewed manually and a separate 500 assessed using GPT-6 Astra), both detected in the manual review. These were historical interpretation errors: a number in the passage was mistaken for a year. A further 236 chronological and 114 geographical conflicts were flagged for review and carried forward to the procedure described in Section 2.3.2. These figures describe the dissertation research, not a fresh execution of the example or the public notebook.
 
 ## Citation
 

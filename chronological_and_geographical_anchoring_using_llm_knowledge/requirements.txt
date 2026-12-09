@@ -1,0 +1,5 @@
+# Direct third-party dependencies imported by the supplied notebook.
+# Exact package versions were not recorded in the notebook.
+openai
+tiktoken
+pandas
