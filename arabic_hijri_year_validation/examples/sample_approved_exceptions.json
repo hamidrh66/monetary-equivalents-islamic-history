@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Synthetic demonstration entries for the optional reference-ledger format.",
+  "item_references": {
+    "demo.007": {
+      "match_year_of_transaction_final_Arabic": "سنة 137 للمسيح",
+      "accepted_hijri_years": [
+        -500
+      ],
+      "rule": "demonstration_reviewed_calendar_reference",
+      "reason": "Demonstration reference supplying the Hijri candidate -500 for this calendar-labelled text. The validator reads the reference; it does not calculate the conversion."
+    }
+  },
+  "confirmed_non_year_markers": {
+    "demo.011": {
+      "match_year_of_transaction_final_Arabic": "133",
+      "reason": "Demonstration reference classifying this standalone number as an editorial marker."
+    }
+  }
+}

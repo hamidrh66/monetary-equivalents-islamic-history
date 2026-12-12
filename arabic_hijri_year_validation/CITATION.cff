@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite the main research repository as
+  specified in preferred-citation.
+type: software
+title: "Arabic Hijri Year Validation"
+license: "MIT"
+authors:
+  - family-names: "Hakimi"
+    given-names: "Hamid Reza"
+    affiliation: "University of Hamburg"
+    orcid: "https://orcid.org/0009-0007-2213-6549"
+repository-code: "https://github.com/hamidrh66/monetary-equivalents-islamic-history"
+url: "https://github.com/hamidrh66/monetary-equivalents-islamic-history"
+abstract: >-
+  Validation of Arabic Hijri year expressions against stored integer years in
+  JSON monetary records, using documented numerical and period conventions,
+  optional reviewed references, and exact, tolerance, and omitted-digit
+  comparisons. Statuses and audit reports preserve the original year fields.
+keywords:
+  - Arabic
+  - Hijri years
+  - historical texts
+  - data validation
+preferred-citation:
+  type: software
+  title: "Code for: Monetary Equivalents in Premodern Islamic Historical and Biographical Texts (1–1000 AH / 600–1600 CE): Algorithmic Analysis into Economic History"
+  authors:
+    - family-names: "Hakimi"
+      given-names: "Hamid Reza"
+      affiliation: "University of Hamburg"
+      orcid: "https://orcid.org/0009-0007-2213-6549"
+  repository-code: "https://github.com/hamidrh66/monetary-equivalents-islamic-history"
+  url: "https://github.com/hamidrh66/monetary-equivalents-islamic-history"
+  doi: "10.5281/zenodo.18874976"

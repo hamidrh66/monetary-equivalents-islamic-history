@@ -1,0 +1,3 @@
+# Python 3.9 or later is required.
+# Runtime and regression tests use the Python standard library only.
+# No third-party packages need to be installed.

@@ -1,0 +1,177 @@
+{
+  "demo_record_001": {
+    "description": "Synthetic examples for software demonstration; not a research-corpus extract.",
+    "ann": {
+      "monetary_info": [
+        {
+          "monetary_item_id": "demo.001",
+          "year_of_transaction_final_Arabic": "ثمان وستين ومائة",
+          "year_of_transaction_final_in_digits": "168"
+        },
+        {
+          "monetary_item_id": "demo.002",
+          "year_of_transaction_final_Arabic": "سنة 165",
+          "year_of_transaction_final_in_digits": "180"
+        },
+        {
+          "monetary_item_id": "demo.003",
+          "year_of_transaction_final_Arabic": "- الطبقة العشرون 191- 200 ه V04P1025 tab20",
+          "year_of_transaction_final_in_digits": "200"
+        },
+        {
+          "monetary_item_id": "demo.004",
+          "year_of_transaction_final_Arabic": "null",
+          "year_of_transaction_final_in_digits": "null"
+        },
+        {
+          "monetary_item_id": "demo.005",
+          "year_of_transaction_final_Arabic": "عمره خمسون سنة",
+          "year_of_transaction_final_in_digits": "50"
+        },
+        {
+          "monetary_item_id": "demo.006",
+          "year_of_transaction_final_Arabic": "في الفصل الثاني من القرن السادس",
+          "year_of_transaction_final_in_digits": "600"
+        },
+        {
+          "monetary_item_id": "demo.007",
+          "year_of_transaction_final_Arabic": "سنة 137 للمسيح",
+          "year_of_transaction_final_in_digits": "-500",
+          "demonstration_note": "Synthetic ledger demonstration: the optional reference supplies a Hijri candidate; the validator does not calculate the calendar conversion."
+        },
+        {
+          "monetary_item_id": "demo.008",
+          "year_of_transaction_final_Arabic": "سنة ۶۷۶",
+          "year_of_transaction_final_in_digits": "676"
+        },
+        {
+          "monetary_item_id": "demo.009",
+          "year_of_transaction_final_Arabic": "سنة 1330 ه 1912 م",
+          "year_of_transaction_final_in_digits": "1330"
+        },
+        {
+          "monetary_item_id": "demo.010",
+          "year_of_transaction_final_Arabic": "قبل الهجرة بثلاث وخمسين سنة",
+          "year_of_transaction_final_in_digits": "-53"
+        },
+        {
+          "monetary_item_id": "demo.011",
+          "year_of_transaction_final_Arabic": "133",
+          "year_of_transaction_final_in_digits": "133",
+          "demonstration_note": "The optional sample ledger treats this invented standalone number as an editorial marker; without a ledger it is parsed as a bare year."
+        },
+        {
+          "monetary_item_id": "demo.012",
+          "year_of_transaction_final_Arabic": "منتصف المائة الخامسة من الهجرة",
+          "year_of_transaction_final_in_digits": "450"
+        },
+        {
+          "monetary_item_id": "demo.013",
+          "year_of_transaction_final_Arabic": "سنة 165",
+          "year_of_transaction_final_in_digits": "179"
+        },
+        {
+          "monetary_item_id": "demo.014",
+          "year_of_transaction_final_Arabic": "سنة ست وخمسين",
+          "year_of_transaction_final_in_digits": "756"
+        },
+        {
+          "monetary_item_id": "demo.015",
+          "year_of_transaction_final_Arabic": "سنة خمسين",
+          "year_of_transaction_final_in_digits": "756"
+        },
+        {
+          "monetary_item_id": "demo.016",
+          "year_of_transaction_final_Arabic": "سنة تسع وعشرين أو ست وخمسين",
+          "year_of_transaction_final_in_digits": "756"
+        },
+        {
+          "monetary_item_id": "demo.017",
+          "year_of_transaction_final_Arabic": "سنة تسع وعشرين أو خمسين",
+          "year_of_transaction_final_in_digits": "756"
+        },
+        {
+          "monetary_item_id": "demo.018",
+          "year_of_transaction_final_Arabic": "سنة أربع أو تسعين",
+          "year_of_transaction_final_in_digits": "94"
+        },
+        {
+          "monetary_item_id": "demo.019",
+          "year_of_transaction_final_Arabic": "سنة سبع",
+          "year_of_transaction_final_in_digits": "367"
+        },
+        {
+          "monetary_item_id": "demo.020",
+          "year_of_transaction_final_Arabic": "سنة سبع",
+          "year_of_transaction_final_in_digits": "1127"
+        },
+        {
+          "monetary_item_id": "demo.021",
+          "year_of_transaction_final_Arabic": "سنة اثنتين وأربعين",
+          "year_of_transaction_final_in_digits": "756"
+        },
+        {
+          "monetary_item_id": "demo.022",
+          "year_of_transaction_final_Arabic": "سنة إحدى وأربعين",
+          "year_of_transaction_final_in_digits": "756"
+        },
+        {
+          "monetary_item_id": "demo.023",
+          "year_of_transaction_final_Arabic": "سنة ثمان",
+          "year_of_transaction_final_in_digits": "367"
+        },
+        {
+          "monetary_item_id": "demo.024",
+          "year_of_transaction_final_Arabic": "سنة سبع",
+          "year_of_transaction_final_in_digits": "10067"
+        },
+        {
+          "monetary_item_id": "demo.025",
+          "year_of_transaction_final_Arabic": "سنة سبع أو ثمان",
+          "year_of_transaction_final_in_digits": "367"
+        },
+        {
+          "monetary_item_id": "demo.026",
+          "year_of_transaction_final_Arabic": "سنة ثمان",
+          "year_of_transaction_final_in_digits": "107"
+        },
+        {
+          "monetary_item_id": "demo.027",
+          "year_of_transaction_final_Arabic": "قبل الهجرة بثلاث وخمسين سنة",
+          "year_of_transaction_final_in_digits": "-39"
+        },
+        {
+          "monetary_item_id": "demo.028",
+          "year_of_transaction_final_Arabic": "قبل الهجرة بثلاث وخمسين سنة",
+          "year_of_transaction_final_in_digits": "-38"
+        },
+        {
+          "monetary_item_id": "demo.029",
+          "year_of_transaction_final_Arabic": "سنة سبع قبل الهجرة",
+          "year_of_transaction_final_in_digits": "7",
+          "demonstration_note": "The general tolerance compares signed integers: abs(7 - (-7)) is 14. This is a declared comparison policy, not calendar-year counting."
+        },
+        {
+          "monetary_item_id": "demo.030",
+          "year_of_transaction_final_Arabic": "سنة سبع قبل الهجرة",
+          "year_of_transaction_final_in_digits": "8"
+        },
+        {
+          "monetary_item_id": "demo.031",
+          "year_of_transaction_final_Arabic": "سنة 165",
+          "year_of_transaction_final_in_digits": 165.0
+        },
+        {
+          "monetary_item_id": "demo.032",
+          "year_of_transaction_final_Arabic": null,
+          "year_of_transaction_final_in_digits": null
+        },
+        {
+          "monetary_item_id": "demo.033",
+          "year_of_transaction_final_Arabic": "سنة 7 أو سنة 29",
+          "year_of_transaction_final_in_digits": "107"
+        }
+      ]
+    }
+  }
+}
