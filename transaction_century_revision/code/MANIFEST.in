@@ -1,0 +1,5 @@
+include README.md LICENSE requirements-tested.txt revise_years.py
+include transaction_century_revision_colab.ipynb
+recursive-include src *.py
+recursive-include scripts *.py
+recursive-include tests *.py *.json

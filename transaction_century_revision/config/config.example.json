@@ -1,0 +1,18 @@
+{
+  "input_json": "../data/input.json",
+  "work_root": "../runs",
+  "run_id": "corpus-pilot-001",
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "medium",
+  "max_output_tokens": 12000,
+  "max_items_per_request": 5,
+  "max_estimated_input_tokens_per_request": 260000,
+  "max_requests_per_batch_file": 40000,
+  "max_batch_file_bytes": 199229440,
+  "max_objects": 100,
+  "batch_input_price_per_million": null,
+  "batch_output_price_per_million": null,
+  "estimated_output_tokens_per_item": 250,
+  "your_batch_queue_limit_tokens": null,
+  "write_indented_json": true
+}

@@ -1,0 +1,44 @@
+# Local credentials, configurations, and corpus data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/config/config.json
+/config/config.local*.json
+data/
+runs/
+
+# Generated request, response, and audit files
+requests/
+outputs/
+batch_error_files/
+audit/
+manifest.json
+request_map.json
+config.snapshot.json
+response_format.snapshot.json
+system_prompt.snapshot.txt
+merge_summary.json
+updated_dataset*.json
+batch_*.jsonl
+*.log
+*.lock
+
+# Python, notebook, packaging, and editor artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/

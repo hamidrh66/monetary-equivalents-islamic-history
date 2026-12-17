@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "transaction-century-revision"
+version = "1.0.0"
+description = "Auditable review of abbreviated Hijri transaction years in Arabic historical texts"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Hamid Reza Hakimi"}]
+license = {file = "LICENSE"}
+dependencies = [
+  "openai>=2.0,<3",
+  "tiktoken>=0.8,<1",
+]
+keywords = ["Arabic", "digital humanities", "Hijri", "historical texts", "research software"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Text Processing",
+]
+
+[project.urls]
+Repository = "https://github.com/hamidrh66/monetary-equivalents-islamic-history"
+Documentation = "https://github.com/hamidrh66/monetary-equivalents-islamic-history/tree/main/transaction_century_revision"
+
+[project.optional-dependencies]
+dev = ["build>=1.2,<2", "jsonschema>=4.23,<5", "PyYAML>=6,<7"]
+
+[project.scripts]
+century-revision = "century_revision.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

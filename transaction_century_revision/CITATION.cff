@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the dissertation code repository using the preferred citation
+  below and identify the transaction_century_revision folder for Section 2.3.3.
+  For an archived implementation, include the release and version DOI of the
+  archive containing this folder.
+title: "Transaction Century Revision"
+type: software
+authors:
+  - family-names: "Hakimi"
+    given-names: "Hamid Reza"
+    affiliation: "University of Hamburg"
+    orcid: "https://orcid.org/0009-0007-2213-6549"
+abstract: >-
+  Research software accompanying Section 2.3.3 of the dissertation Monetary
+  Equivalents in Premodern Islamic Historical and Biographical Texts
+  (1–1000 AH / 600–1600 CE): Algorithmic Analysis into Economic History.
+  The workflow uses the OpenAI Batch API with a configurable model to examine
+  monetary transaction years from 1 through 99 AH and determine whether the
+  assigned year is correct or an omitted century can be restored. It uses
+  supplied Arabic passages and hierarchical headings, supplemented by
+  historical knowledge held by the model. Proposed revisions preserve the
+  original short year and are recorded with evidence categories, source
+  quotations, explanations, confidence scores, and validation audits.
+license: MIT
+repository-code: "https://github.com/hamidrh66/monetary-equivalents-islamic-history/tree/main/transaction_century_revision"
+url: "https://github.com/hamidrh66/monetary-equivalents-islamic-history"
+keywords:
+  - digital humanities
+  - Islamic economic history
+  - classical Arabic
+  - monetary history
+  - Hijri years
+  - omitted centuries
+  - chronological validation
+  - historical inference
+  - large language models
+  - OpenAI Batch API
+preferred-citation:
+  type: software
+  title: "Code for: Monetary Equivalents in Premodern Islamic Historical and Biographical Texts (1–1000 AH / 600–1600 CE): Algorithmic Analysis into Economic History"
+  authors:
+    - family-names: "Hakimi"
+      given-names: "Hamid Reza"
+      affiliation: "University of Hamburg"
+      orcid: "https://orcid.org/0009-0007-2213-6549"
+  repository-code: "https://github.com/hamidrh66/monetary-equivalents-islamic-history"
+  url: "https://github.com/hamidrh66/monetary-equivalents-islamic-history"

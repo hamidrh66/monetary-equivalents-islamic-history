@@ -1,0 +1,1608 @@
+{
+  "0654SibtIbnJawzi.MiratZaman.837468296892": {
+    "cat": "BIO",
+    "head": {
+      "h1": "[القرن الأول للهجرة النبوية]",
+      "h2": "السنة السابعة والخمسون",
+      "page_tag": "PageV07P365"
+    },
+    "id": "XYG4B7",
+    "onom_full": "السعدي أبو محمد عبد الله بن عمرو بن وقدان بن عبد شمس بن عبد ود بن عبد بن وقدان العامري",
+    "onom_items": {
+      "ism": [
+        "عبد الله"
+      ],
+      "kun": [
+        "أبو محمد"
+      ],
+      "nas": [
+        "عمرو",
+        "وقدان",
+        "عبد شمس",
+        "عبد ود",
+        "عبد",
+        "وقدان"
+      ],
+      "nsb": [
+        "العامري"
+      ],
+      "shr": [
+        "السعدي"
+      ]
+    },
+    "txt": "عبد الله بن عمرو بن وقدان\nابن عبد شمس بن عبد ود العامري .\nوقيل : عبد الله بن عبد بن وقدان ، كنيته أبو محمد ، ويعرف بالسعدي ؛ لأنه كان مسترضعا في بني سعد بن بكر بن وائل ، من الطبقة الرابعة من مسلمة الفتح .\nصحب رسول الله - صلى الله عليه وسلم - ، وروى عنه ، وتحول إلى الشام ، فنزل دمشق ، وتوفي بها ، وقيل : نزل حمص .\nوكان مرضيا في أهل الشام ، قال له عمر بن الخطاب رضوان الله عليه : علام يحبك أهل الشام ؟ قال : أغازيهم فأواسيهم . فعرض عليه أعمر ، عشرة آلاف درهم وقال : خذها فاستعن بها على غزواتك . فقال : إني عنها لفي غنى . فقال عمر رضوان الله عليه : لقد عرض علي رسول الله - صلى الله عليه وسلم - مالا دون الذي عرضت عليك ، فقلت له مثل الذي قلت لي ، فقال : \" يا عمر ، إذا آتاك الله مالا لم تسله ، ولم تشره إليه نفسك ، فاقبله ، فإنما هو رزق الله ساقه إليك \" .\nأسند الحديث عن النبي - صلى الله عليه وسلم - ، وقد روى عن عمر بن الخطاب - رضي الله عنه - ، وروى عنه حويطب بن عبد العزى ، وبسر بن أبي أرطاة ، وعبد الله بن محيريز ، ومالك بن يخامر السكسكي ، وغيرهم .\nوهو الذي سأل رسول الله - صلى الله عليه وسلم - : أنقطعت الهجرة ؟ قال : \" لا تنقطع ما قوتل الكفار \" .",
+    "topo": [
+      {
+        "entity": "الشام",
+        "URI": "@SHAM_P@",
+        "cat": "X",
+        "count": 3
+      },
+      {
+        "entity": "دمشق",
+        "URI": "@DIMASHQ_363E335N_S@",
+        "cat": "G",
+        "count": 1
+      },
+      {
+        "entity": "حمص",
+        "URI": "@HIMS_367E347N_S@",
+        "cat": "G",
+        "count": 1
+      }
+    ],
+    "min_date": null,
+    "max_date": null,
+    "birth": null,
+    "death": null,
+    "same": [],
+    "context_added_from_neighboring_MIUs": false,
+    "ann": {
+      "monetary_info": [
+        {
+          "monetary_item_id": "0654SibtIbnJawzi.MiratZaman.837468296892.ID0001",
+          "exact_phrase_in_text_Arabic": "فعرض عليه أعمر ، عشرة آلاف درهم وقال : خذها فاستعن بها على غزواتك .",
+          "amount_of_money_in_digits": "10000",
+          "currency_Arabic": "درهم",
+          "currency": "Dirham",
+          "year_of_transaction_Arabic": "null",
+          "year_of_transaction_in_digits": "null",
+          "other_years_Arabic": [],
+          "other_years_in_digits": [],
+          "location_of_transaction_Arabic": "null",
+          "amount_of_item_in_transaction_Arabic": "null",
+          "payer_or_owner_Arabic": "عمر بن الخطاب",
+          "payer_or_owner_categories_controlled": [
+            "caliph"
+          ],
+          "payer_or_owner_categories_free": [
+            "caliph",
+            "companion"
+          ],
+          "payee_Arabic": "عبد الله بن عمرو بن وقدان",
+          "payee_categories_controlled": [
+            "companion"
+          ],
+          "payee_categories_free": [
+            "companion",
+            "military_personnel"
+          ],
+          "money_paid_for_Arabic": "فاستعن بها على غزواتك",
+          "reason_of_transaction": "support for his military expeditions",
+          "reason_categories_controlled": [
+            "military_expenses"
+          ],
+          "reason_categories_free": [
+            "military_support",
+            "charity"
+          ],
+          "year_of_transaction_approximate_Arabic": "السنة السابعة والخمسون",
+          "year_of_transaction_approximate_in_digits": "57",
+          "year_evidence_type": "header",
+          "year_evidence_quote": "السنة السابعة والخمسون",
+          "year_review_required": false,
+          "year_review_reason": "null",
+          "place_of_transaction_approximate_Arabic": "الشام",
+          "place_evidence_type": "direct_event",
+          "place_evidence_quote": "وكان مرضيا في أهل الشام ، قال له عمر بن الخطاب رضوان الله عليه : علام يحبك أهل الشام ؟",
+          "place_review_required": false,
+          "place_review_reason": "null",
+          "year_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "year_of_transaction_approximate_LLM_knowledge_in_digits": "null",
+          "year_LLM_knowledge_evidence_type": "not_sent",
+          "year_LLM_knowledge_evidence_quote": "null",
+          "year_LLM_knowledge_confidence": "null",
+          "year_LLM_knowledge_reason": "null",
+          "place_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "place_LLM_knowledge_evidence_type": "not_sent",
+          "place_LLM_knowledge_evidence_quote": "null",
+          "place_LLM_knowledge_confidence": "null",
+          "place_LLM_knowledge_reason": "null",
+          "year_of_transaction_final_Arabic": "السنة السابعة والخمسون",
+          "year_of_transaction_final_in_digits": "57",
+          "year_of_transaction_final_source": "approximate",
+          "place_of_transaction_final_Arabic": "الشام",
+          "place_of_transaction_final_source": "approximate",
+          "place_of_transaction_final_Arabic_name": "الشام",
+          "place_of_transaction_final_Arabic_name_last_choice": "الشام",
+          "place_of_transaction_final_Arabic_name_last_choice_place": "al-Sham (Greater Syria)",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city": "Damascus",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_Arabic": "دمشق",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_basis": "region_representative",
+          "place_of_transaction_final_Arabic_name_last_choice_place_region": "al-Šām (Greater Syria)",
+          "place_of_transaction_final_Arabic_name_last_choice_place_explanations": "The selected place names the historical region of al-Sham, normalized as the Greater Syria area. The interpreted area is assigned to al-Šām (Greater Syria). Its fixed approved representative is Damascus (دمشق); Python applied the approved table after interpretation. This marker is a regional proxy. Damascus (دمشق) is the fixed representative of al-Šām (Greater Syria); the marker represents the area rather than an exact event location.",
+          "place_of_transaction_final_map_id": "DIMASHQ_363E335N_S"
+        }
+      ]
+    }
+  },
+  "0230IbnSacd.TabaqatKubra.863154213398": {
+    "cat": "BIO",
+    "head": {
+      "h1": "- تسمية من أحصينا من أصحاب رسول الله صلى الله عليه وسلم من المهاجرين والأنصار وغيرهم",
+      "h2": "- الطبقة الثالثة من المهاجرين والأنصار ممن شهد الخندق وما بعدها (1).",
+      "h3": "- منهم من المهاجرين ممن أسلم فيما بين الخندق وفتح مكة",
+      "h4": "- ومن قضاعة بن مالك بن عمرو بن مرة بن زيد بن مالك بن حمير، ثم من جهينة بن زيد بن ليث بن سود بن أسلم بن الحاف بن قضاعة",
+      "page_tag": "PageV05P268"
+    },
+    "id": "XIYFS6",
+    "onom_full": "الحارث بن عبد الله الجهني",
+    "onom_items": {
+      "ism": [
+        "الحارث"
+      ],
+      "nas": [
+        "عبد الله"
+      ],
+      "nsb": [
+        "الجهني"
+      ]
+    },
+    "txt": "الحارث بن عبد الله الجهني\n6335 - أخبرنا حماد بن عمرو الضبي ، قال : حدثنا زيد بن رفيع ، عن معبد الجهني ، قال : بعثني الضحاك بن قيس إلى الحارث بن عبد الله الجهني بعشرين ألف درهم ، فقال : قل له : إن أمير المؤمنين أمرنا أن ننفق عليك ، فاستعن بهذه . فانطلقت إليه ، فقلت له : أصلحك الله ، إن الأمير بعثني إليك بهذه الدراهم - وأخبره أمرها - فقال : من أنت ؟ قلت : أنا معبد بن عبد الله بن عويمر ، فقال : نعم ، وأمرني أن أسألك عن الكلمات التي قال لك الحبر باليمن يوم كذا وكذا ؟ قال : نعم ، بعثني رسول الله صلى الله عليه وسلم إلى اليمن ، ولو أومن أنه يموت لم أفارقه ، فانطلقت ، فأتاني الحبر ، فقال : إن محمدا قد مات ، فقلت له : متى ؟ فقال : اليوم ، فلو أن عندي سلاحا لقاتلته ، فلم أمكث إلا يسيرا حتى أتى كتاب من أبي بكر أن رسول الله صلى الله عليه وسلم قد مات ، وبايع الناس لي خليفة من بعده ، فبايع من قبلك ، فقلت : إن رجلا أخبرني بهذا من يومه لخليق أن يكون عنده علم ، فأرسلت إليه ، فقلت : إن ما قلت كان حقا ، قال : ما كنت لأكذب ، فقلت له : من أين تعلم ذلك ؟ فقال : إنه نبي نجده في الكتب أنه يموت يوم كذا وكذا ، قلت : وكيف نكون بعده ؟ قال : تستدير رحاكم إلى خمس وثلاثين سنة ما زاد يوما .",
+    "topo": [
+      {
+        "entity": "اليمن",
+        "URI": "@YAMAN_P@",
+        "cat": "X",
+        "count": 2
+      }
+    ],
+    "min_date": null,
+    "max_date": null,
+    "birth": null,
+    "death": null,
+    "same": [],
+    "context_added_from_neighboring_MIUs": false,
+    "ann": {
+      "monetary_info": [
+        {
+          "monetary_item_id": "0230IbnSacd.TabaqatKubra.863154213398.ID0001",
+          "exact_phrase_in_text_Arabic": "بعثني الضحاك بن قيس إلى الحارث بن عبد الله الجهني بعشرين ألف درهم ، فقال : قل له : إن أمير المؤمنين أمرنا أن ننفق عليك ، فاستعن بهذه .",
+          "amount_of_money_in_digits": "20000",
+          "currency_Arabic": "درهم",
+          "currency": "Dirham",
+          "year_of_transaction_Arabic": "null",
+          "year_of_transaction_in_digits": "null",
+          "other_years_Arabic": [],
+          "other_years_in_digits": [],
+          "location_of_transaction_Arabic": "null",
+          "amount_of_item_in_transaction_Arabic": "null",
+          "payer_or_owner_Arabic": "أمير المؤمنين",
+          "payer_or_owner_categories_controlled": [
+            "caliph"
+          ],
+          "payer_or_owner_categories_free": [
+            "caliph"
+          ],
+          "payee_Arabic": "الحارث بن عبد الله الجهني",
+          "payee_categories_controlled": [
+            "companion"
+          ],
+          "payee_categories_free": [
+            "companion",
+            "sahabi"
+          ],
+          "money_paid_for_Arabic": "أن ننفق عليك ، فاستعن بهذه",
+          "reason_of_transaction": "financial support for his living expenses",
+          "reason_categories_controlled": [
+            "living_expenses",
+            "charity"
+          ],
+          "reason_categories_free": [
+            "financial_support",
+            "aid_to_companion"
+          ],
+          "year_of_transaction_approximate_Arabic": "null",
+          "year_of_transaction_approximate_in_digits": "null",
+          "year_evidence_type": "none",
+          "year_evidence_quote": "null",
+          "year_review_required": false,
+          "year_review_reason": "null",
+          "place_of_transaction_approximate_Arabic": "null",
+          "place_evidence_type": "none",
+          "place_evidence_quote": "null",
+          "place_review_required": false,
+          "place_review_reason": "null",
+          "year_of_transaction_approximate_LLM_knowledge_Arabic": "سنة ستين للهجرة",
+          "year_of_transaction_approximate_LLM_knowledge_in_digits": "60",
+          "year_LLM_knowledge_evidence_type": "reign_inference",
+          "year_LLM_knowledge_evidence_quote": "الضحاك بن قيس",
+          "year_LLM_knowledge_confidence": 0.32,
+          "year_LLM_knowledge_reason": "The payment is plausibly situated during the rule of Muawiya, under whom al-Dahhak ibn Qays held authority, so the latest year of that reign is used as required for a reign-based inference.",
+          "place_of_transaction_approximate_LLM_knowledge_Arabic": "الشام",
+          "place_LLM_knowledge_evidence_type": "reign_inference",
+          "place_LLM_knowledge_evidence_quote": "الضحاك بن قيس",
+          "place_LLM_knowledge_confidence": 0.7,
+          "place_LLM_knowledge_reason": "Al-Dahhak ibn Qays’s service under Muawiya makes Syria the defensible administrative setting of the remittance; Yemen belongs to al-Harith’s earlier prophetic mission.",
+          "year_of_transaction_final_Arabic": "سنة ستين للهجرة",
+          "year_of_transaction_final_in_digits": "60",
+          "year_of_transaction_final_source": "LLM_knowledge_gpt56luna",
+          "place_of_transaction_final_Arabic": "الشام",
+          "place_of_transaction_final_source": "LLM_knowledge_gpt61SolMedium",
+          "place_of_transaction_final_Arabic_name": "الشام",
+          "place_of_transaction_final_Arabic_name_last_choice": "الشام",
+          "place_of_transaction_final_Arabic_name_last_choice_place": "Greater Syria",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city": "Damascus",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_Arabic": "دمشق",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_basis": "region_representative",
+          "place_of_transaction_final_Arabic_name_last_choice_place_region": "al-Šām (Greater Syria)",
+          "place_of_transaction_final_Arabic_name_last_choice_place_explanations": "The selected annotation explicitly names al-Shām, normalized here as the historical geographical area Greater Syria. This normalizes the selected place only and does not independently verify the remittance location. The interpreted area is assigned to al-Šām (Greater Syria). Its fixed approved representative is Damascus (دمشق); Python applied the approved table after interpretation. This marker is a regional proxy. Damascus (دمشق) is the fixed representative of al-Šām (Greater Syria); the marker represents the area rather than an exact event location.",
+          "place_of_transaction_final_map_id": "DIMASHQ_363E335N_S"
+        }
+      ]
+    }
+  },
+  "0711IbnManzurIfriqi.MukhtasarTarikhDimashq.907697862162": {
+    "cat": "BIO",
+    "head": {
+      "h1": "حرف العين المهملة",
+      "page_tag": "PageV18P253"
+    },
+    "id": "L8ZTW2",
+    "onom_full": "أبو حفص عمر بن بلال الأسدي",
+    "onom_items": {
+      "ism": [
+        "عمر"
+      ],
+      "kun": [
+        "أبو حفص"
+      ],
+      "nas": [
+        "بلال"
+      ],
+      "nsb": [
+        "الأسدي"
+      ]
+    },
+    "txt": "عمر بن بلال أبو حفص الأسدي\nمن أصحاب عبد الملك بن مروان .\nكان عبد الملك بن مروان من أشد الناس حبا لامرأته عاتكة بنت يزيد بن معاوية ، فغضبت على عبد الملك ، وكان بينهما باب فحجبته ، وأغلقت ذلك الباب ، فشق على عبد الملك ، فشكا إلى خاصته ، فقال له عمر بن بلال : ما لي عندك إن رضيت ؟ قال : حكمك ، قال : فأتى عمر بن بلال بابها ، فبكى ، فخرجت إليه حاضنتها ومواليها وجواريها ؛ فقلن : مالك ؟ فقال : فزغت إلى عاتكة ورجوتها ، فقد علمت مكاني من أمير المؤمنين معاوية ومن يزيد بعده ، فقلن : مالك ؟ فقال : كان لي ابنان لم يكن لي غيرهما فقتل أحدهما صاحبه : فقال أمير المؤمنين : أنا قاتل الآخر ، فقلت : أنا الولي ، وقد عفوت ، فقال : لا أعود الناس هذه العادة ، فرجوت أن يحيي الله ابني بك ، فدخلن عليها ، فقالت : فما أصنع مع غضبي عليه ؟ وما أظهرت له ؟ فقلن : إذا والله يقتل ابنه ، فلم يزلن بها حتى دعت بثيابها ، فلبستها ، ثم خرجت من الباب ، وأقبل\nخديج الخادم ، فقال : يا أمير المؤمنين ، عاتكة قد أقبلت ، فقال : ويلك ! ما تقول ؟ قال : قد والله طلعت ، قال : فأقبلت ، فسلمت ، فلم يرد ، فقالت له : أما والله لولا عمر بن بلال ما جئت قط ، ولا بد من أن تهب لي ابنه فإنه الولي ، وقد عفا ، قال : إني أكره أن أعود الناس هذه العادة ، فقالت : أنشدك الله يا أمير المؤمنين ، فقد عرفت مكانه من معاوية بن يزيد ، ولم تزل حتى أخذت رجله فقبلتها ، فقال : هو لك ، ولم يبرحا حتى اصطلحا . قال : ثم راح عمر بن بلال إلى عبد الملك فقال له : حاجتك ؟ قال : مزرعة بعبيدها ، وما فيها ، وألف دينار ، وفرائض لولدي ، وأهل بيتي ، وإلحاق عيالي ، قال : ذلك لك .",
+    "topo": [],
+    "min_date": null,
+    "max_date": null,
+    "birth": null,
+    "death": null,
+    "same": [],
+    "context_added_from_neighboring_MIUs": false,
+    "ann": {
+      "monetary_info": [
+        {
+          "monetary_item_id": "0711IbnManzurIfriqi.MukhtasarTarikhDimashq.907697862162.ID0001",
+          "exact_phrase_in_text_Arabic": "قال : ثم راح عمر بن بلال إلى عبد الملك فقال له : حاجتك ؟ قال : مزرعة بعبيدها ، وما فيها ، وألف دينار ، وفرائض لولدي ، وأهل بيتي ، وإلحاق عيالي ، قال : ذلك لك .",
+          "amount_of_money_in_digits": "1000",
+          "currency_Arabic": "دينار",
+          "currency": "dinar",
+          "year_of_transaction_Arabic": "null",
+          "year_of_transaction_in_digits": "null",
+          "other_years_Arabic": [],
+          "other_years_in_digits": [],
+          "location_of_transaction_Arabic": "null",
+          "amount_of_item_in_transaction_Arabic": "null",
+          "payer_or_owner_Arabic": "عمر بن بلال",
+          "payer_or_owner_categories_controlled": [
+            "other"
+          ],
+          "payer_or_owner_categories_free": [
+            "courtier"
+          ],
+          "payee_Arabic": "عبد الملك بن مروان",
+          "payee_categories_controlled": [
+            "caliph"
+          ],
+          "payee_categories_free": [
+            "caliph"
+          ],
+          "money_paid_for_Arabic": "مزرعة بعبيدها ، وما فيها ، وألف دينار ، وفرائض لولدي ، وأهل بيتي ، وإلحاق عيالي",
+          "reason_of_transaction": "reward for reconciling the caliph with his wife and interceding for his son",
+          "reason_categories_controlled": [
+            "remuneration"
+          ],
+          "reason_categories_free": [
+            "reward",
+            "gift"
+          ],
+          "year_of_transaction_approximate_Arabic": "null",
+          "year_of_transaction_approximate_in_digits": "null",
+          "year_evidence_type": "copied_from_main_2",
+          "year_evidence_quote": "null",
+          "year_review_required": false,
+          "year_review_reason": "null",
+          "place_of_transaction_approximate_Arabic": "null",
+          "place_evidence_type": "copied_from_main_2",
+          "place_evidence_quote": "null",
+          "place_review_required": false,
+          "place_review_reason": "null",
+          "year_of_transaction_approximate_LLM_knowledge_Arabic": "سنة ست وثمانين للهجرة",
+          "year_of_transaction_approximate_LLM_knowledge_in_digits": "86",
+          "year_LLM_knowledge_evidence_type": "reign_inference",
+          "year_LLM_knowledge_evidence_quote": "عبد الملك بن مروان",
+          "year_LLM_knowledge_confidence": 0.48,
+          "year_LLM_knowledge_reason": "The grant was made by Abd al-Malik ibn Marwan and therefore occurred during his reign; the latest regnal year, his death year 86 AH, is selected.",
+          "place_of_transaction_approximate_LLM_knowledge_Arabic": "دمشق",
+          "place_LLM_knowledge_evidence_type": "reign_inference",
+          "place_LLM_knowledge_evidence_quote": "عبد الملك بن مروان",
+          "place_LLM_knowledge_confidence": 0.5,
+          "place_LLM_knowledge_reason": "The transaction occurred in the ruler's household or court, and Damascus was Abd al-Malik's principal seat of rule.",
+          "year_of_transaction_final_Arabic": "سنة ست وثمانين للهجرة",
+          "year_of_transaction_final_in_digits": "86",
+          "year_of_transaction_final_source": "LLM_knowledge_gpt56luna",
+          "place_of_transaction_final_Arabic": "دمشق",
+          "place_of_transaction_final_source": "LLM_knowledge_gpt56luna",
+          "place_of_transaction_final_Arabic_name": "دمشق",
+          "place_of_transaction_final_Arabic_name_last_choice": "دمشق",
+          "place_of_transaction_final_Arabic_name_last_choice_place": "Damascus",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city": "Damascus",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_Arabic": "دمشق",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_basis": "same_city",
+          "place_of_transaction_final_Arabic_name_last_choice_place_region": "al-Šām (Greater Syria)",
+          "place_of_transaction_final_Arabic_name_last_choice_place_explanations": "The selected annotation directly names Damascus. This normalizes the supplied place name and does not independently verify the transaction location. The interpreted place دمشق (Damascus) securely matches the Damascus candidate.",
+          "place_of_transaction_final_map_id": "DIMASHQ_363E335N_S"
+        }
+      ]
+    }
+  },
+  "0748Dhahabi.TarikhIslam.526553084968": {
+    "cat": "CHR",
+    "head": {
+      "h1": "- الطبقة العشرون 191- 200 ه V04P1025 tab20",
+      "h2": "- (الحوادث) BegV04P1027",
+      "h3": "- سنة ثلاث وتسعين"
+    },
+    "id": "V19A9D",
+    "onom_full": null,
+    "onom_items": null,
+    "txt": "توفي فيها : إسماعيل بن علية ، أبو بشر البصري ، زياد بن عبد الرحمن شبطون ، سعيد بن عبد الله المصري الفقيه ، العباس بن الأحنف الشاعر المشهور ، العباس بن الحسن العلوي الشاعر ، العباس بن الفضل بن الربيع الحاجب ، عبد الله بن كليب المرادي بمصر ، عون بن عبد الله المسعودي ، محمد بن جعفر البصري غندر ، مخلد بن يزيد الحراني ، مروان بن معاوية الفزاري نزيل دمشق ، نصر بن باب الخراساني بها ، هارون الرشيد أبو جعفر بطوس ، أبو بكر بن عياش المقرئ بالكوفة .\n\nوفيها وافى الرشيد جرجان ، فأتته بها خزائن علي بن عيسى على ألف وخمسمائة بعير ، ثم رحل منها في صفر ، وهو عليل إلى طوس ، فلم يزل بها إلى أن توفي .\n\nوفيها كانت وقعة بين هرثمة ، وأصحاب رافع بن الليث ، فانتصر هرثمة ، وأسر أخا رافع ، وملك بخارى ، وقدم بأخي رافع على الرشيد ، فسبه ، ودعا بقصاب ، وقال : فصل أعضاءه ، ففصله .\n\nوذكر بعضهم أن جبريل بن بختيشوع غلط على الرشيد في علته في علاج عالجه به كان سبب منيته ، فهم الرشيد بأن يفصله كما فعل بأخي رافع ، ودعا به فقال : أنظرني إلى غد يا أمير المؤمنين ، فإنك تصبح في عافية ، فمات ذلك اليوم .\n\nوقيل : إن الرشيد رأى مناما أنه يؤم بطوس فبكى ، وقال : احفروا لي قبرا . فحفر له ، ثم حمل في قبة على جمل وسيق به حتى نظر إلى القبر ، فقال : يا ابن آدم تصير إلى هذا ؟ وأمر قوما فنزلوا فختموا فيه ختمة ، وهو في محفة على شفير القبر .\n\nقال ابن جرير : وكان يقتفي أخلاق المنصور ، ويطلب العمل بها ، إلا في بذل المال ، فإنه لم ير خليفة قبله أعطى منه لولي ، وكان يحب الشعر ، ويميل إلى أهل الأدب والفقه ، ويكره المراء في الدين ، ويقول : هو شيء لا نتيجة له ، وبالحري أن لا يكون فيه ثواب .\n\nوكان يحب المديح ويشتريه بأغلى ثمن ، أجاز مرة مروان بن أبي حفصة على قصيدة خمسة آلاف دينار ، وخلعة ، وعشرة من رقيق الروم ، وفرسا من مراكبه .\n\nوقيل : إنه كان مع الرشيد ابن أبي مريم المدني ، وكان مضحكا فكها إخباريا ، فكان الرشيد لا يصبر عنه ولا يمل منه لحسن نوادره ومجونه .\n\nوروي أن ابن السماك دخل على الرشيد يوما فاستسقى ، فأتي بكوز ، فلما أخذه قال : على رسلك يا أمير المؤمنين ، لو منعت هذه الشربة بكم كنت تشتريها ؟ قال : بنصف ملكي ، قال : اشرب هناك الله ، فلما شربها قال : أسألك لو منعت خروجها من بدنك ، بماذا كنت تشتري خروجها ؟ قال : بجميع ملكي ، فقال : إن ملكا قيمته شربة ماء لجدير أن لا ينافس فيه ، قال : فبكى هارون .\n\nوقد ذكرت الرشيد في الأسماء أيضا . وبويع لابنه الأمين محمد في العسكر صبيحة التي توفي فيها الرشيد .\n\nوكان المأمون حينئذ بمرو ، والأمين ببغداد ، فأتاه الخبر ، فصلى بالناس الجمعة ، وخطب ، ونعى الرشيد إلى الناس وبايعه الناس ، فأمر للجند برزق سنتين .\n\nوأخذ رجاء الخادم البرد والقضيب والخاتم ، وسار على البريد في اثنى عشر يوما من مرو حتى قدم بغداد في نصف جمادى الآخرة ، فدفع ذلك إلى الأمين .\n\nوبلغ الخبر المأمون فبايع لأخيه ثم لنفسه ، وأعطى الجند عطاء سنة ، وأخذ يتألف أمراءه وقواده ، ويظهر العدل ، فأحبوا المأمون .\n\nوأما الأمين فإنه بعد بيعته بيوم أمر ببناء ميدان جوار قصر المنصور للعب بالكرة ، ثم قدمت أم جعفر زبيدة في شعبان ، فتلقاها ابنها الأمين ، قدمت من الرقة ومعها جميع الخزائن .\n\nوأقام المأمون على خراسان وإمرتها ، وأهدى للأمين تحفا ونفائس .\n\nوفيها دخل هرثمة حائط سمرقند ، فلجأ رافع إلى المدينة الداخلة ، وراسل رافع الترك فوافوه ، فصار هرثمة في الوسط ، ثم لطف الله به ورد الترك ، فضعف أمر رافع .\n\nوفيها قتل نقفور ملك الروم في حرب برجان ، وبقي في المملكة تسع سنين ، وملك بعده ابنه إستبراق شهرين وهلك ، فملك ميخائيل بن جرجس زوج أخته .",
+    "topo": [
+      {
+        "entity": "مصر",
+        "URI": "@MISR_P@",
+        "cat": "X",
+        "count": 17
+      },
+      {
+        "entity": "دمشق",
+        "URI": "@DIMASHQ_363E335N_S@",
+        "cat": "G",
+        "count": 17
+      },
+      {
+        "entity": "طوس",
+        "URI": "@TUS_594E364N_S@",
+        "cat": "X",
+        "count": 51
+      },
+      {
+        "entity": "الكوفة",
+        "URI": "@KUFA_443E320N_S@",
+        "cat": "X",
+        "count": 17
+      },
+      {
+        "entity": "جرجان::شهرستان",
+        "URI": "@JURJAN_549E373N_R@SHAHRASTAN_552E371N_S@",
+        "cat": "X",
+        "count": 17
+      },
+      {
+        "entity": "بخارى",
+        "URI": "@BUKHARA_644E398N_S@",
+        "cat": "G",
+        "count": 17
+      },
+      {
+        "entity": "مرو",
+        "URI": "@MARW_621E376N_S@",
+        "cat": "X",
+        "count": 34
+      },
+      {
+        "entity": "بغداد",
+        "URI": "@BAGHDAD_443E333N_S@",
+        "cat": "X",
+        "count": 34
+      },
+      {
+        "entity": "الرقة",
+        "URI": "@RAQQA_390E359N_S@",
+        "cat": "X",
+        "count": 17
+      },
+      {
+        "entity": "خراسان",
+        "URI": "@KHURASAN_P@",
+        "cat": "X",
+        "count": 17
+      },
+      {
+        "entity": "سمرقند",
+        "URI": "@SAMARQAND_670E396N_S@",
+        "cat": "X",
+        "count": 17
+      }
+    ],
+    "min_date": null,
+    "max_date": null,
+    "birth": null,
+    "death": null,
+    "same": [],
+    "context_added_from_neighboring_MIUs": false,
+    "ann": {
+      "monetary_info": [
+        {
+          "monetary_item_id": "0748Dhahabi.TarikhIslam.526553084968.ID0001",
+          "exact_phrase_in_text_Arabic": "وكان يحب المديح ويشتريه بأغلى ثمن ، أجاز مرة مروان بن أبي حفصة على قصيدة خمسة آلاف دينار ، وخلعة ، وعشرة من رقيق الروم ، وفرسا من مراكبه .",
+          "amount_of_money_in_digits": "5000",
+          "currency_Arabic": "دينار",
+          "currency": "dinar",
+          "year_of_transaction_Arabic": "null",
+          "year_of_transaction_in_digits": "null",
+          "other_years_Arabic": [],
+          "other_years_in_digits": [],
+          "location_of_transaction_Arabic": "null",
+          "amount_of_item_in_transaction_Arabic": "null",
+          "payer_or_owner_Arabic": "الرشيد",
+          "payer_or_owner_categories_controlled": [
+            "caliph"
+          ],
+          "payer_or_owner_categories_free": [
+            "caliph"
+          ],
+          "payee_Arabic": "مروان بن أبي حفصة",
+          "payee_categories_controlled": [
+            "poet"
+          ],
+          "payee_categories_free": [
+            "poet"
+          ],
+          "money_paid_for_Arabic": "على قصيدة",
+          "reason_of_transaction": "payment for a panegyric poem",
+          "reason_categories_controlled": [
+            "remuneration",
+            "poetry"
+          ],
+          "reason_categories_free": [
+            "poetry",
+            "gift"
+          ],
+          "year_of_transaction_approximate_Arabic": "- سنة ثلاث وتسعين",
+          "year_of_transaction_approximate_in_digits": "93",
+          "year_evidence_type": "header",
+          "year_evidence_quote": "- سنة ثلاث وتسعين",
+          "year_review_required": false,
+          "year_review_reason": "null",
+          "place_of_transaction_approximate_Arabic": "null",
+          "place_evidence_type": "none",
+          "place_evidence_quote": "null",
+          "place_review_required": false,
+          "place_review_reason": "null",
+          "year_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "year_of_transaction_approximate_LLM_knowledge_in_digits": "null",
+          "year_LLM_knowledge_evidence_type": "not_sent",
+          "year_LLM_knowledge_evidence_quote": "null",
+          "year_LLM_knowledge_confidence": "null",
+          "year_LLM_knowledge_reason": "null",
+          "place_of_transaction_approximate_LLM_knowledge_Arabic": "بغداد؛ الرقة",
+          "place_LLM_knowledge_evidence_type": "reign_inference",
+          "place_LLM_knowledge_evidence_quote": "أجاز مرة مروان بن أبي حفصة",
+          "place_LLM_knowledge_confidence": 0.8,
+          "place_LLM_knowledge_reason": "Baghdad/Raqqa court; TDV-HÂRÛNÜRREŞÎD: https://islamansiklopedisi.org.tr/harunurresid",
+          "year_of_transaction_final_Arabic": "- سنة ثلاث وتسعين",
+          "year_of_transaction_final_in_digits": "93",
+          "year_of_transaction_final_source": "approximate",
+          "place_of_transaction_final_Arabic": "بغداد؛ الرقة",
+          "place_of_transaction_final_source": "LLM_knowledge_gpt61SolMedium",
+          "place_of_transaction_final_Arabic_name": "بغداد, الرقة",
+          "place_of_transaction_final_Arabic_name_last_choice": "بغداد",
+          "place_of_transaction_final_Arabic_name_last_choice_place": "Baghdad",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city": "Baghdad",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_Arabic": "بغداد",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_basis": "same_city",
+          "place_of_transaction_final_Arabic_name_last_choice_place_region": "al-ʿIrāq",
+          "place_of_transaction_final_Arabic_name_last_choice_place_explanations": "The supplied alternatives are Baghdad and Raqqa. No decisive item-specific location was established in the targeted context review. First-listed Baghdad is selected under the researcher’s neighboring-region convention, applied to this individually considered pair (N01). Raqqa remains a possible historical setting; the marker is a display convention. The plotted city is Baghdad (بغداد), using its frozen al-Thurayya point.",
+          "place_of_transaction_final_map_id": "BAGHDAD_443E333N_S"
+        }
+      ]
+    }
+  },
+  "0544QadiCiyad.TartibMadarik.481011185751": {
+    "cat": "BIO",
+    "head": {
+      "h1": "ابتداء الطبقات",
+      "h2": "طبقة أخرى",
+      "h3": "ثم من آل حماد بن زيد",
+      "page_tag": "PageV05P267"
+    },
+    "id": "9FQBS8",
+    "onom_full": "التستري أبو عبد الله محمد بن أحمد القاضي التستري",
+    "onom_items": {
+      "ism": [
+        "محمد"
+      ],
+      "kun": [
+        "أبو عبد الله"
+      ],
+      "nas": [
+        "أحمد"
+      ],
+      "nsb": [
+        "القاضي",
+        "التستري"
+      ],
+      "shr": [
+        "التستري"
+      ]
+    },
+    "txt": "أبو عبد الله التستري\nهو محمد بن أحمد القاضي . من أهل البصرة . ويعرف بالتستري . وهو قريب لسهل بن عبد التستري العابد ، ذي الأقاصيص العجيبة . أخذ عن ابراهيم بن حماد ، ومحمد بن خشنان والبرنكاني ، وغيرهم من أئمة المالكيين ، وسمع من أبيه ، وأحمد بن علي بن الحسن ، وابراهيم بن محمد الحلواني ، وجرير بن محمد الغطفاني ، وأبي عبد الله الزبيري ، وأبي بكر بن أبي داود ، وموسى بن سهل بن عبد الحميد ، والحسن بن المثنى ، والحسين بن إسحاق ، والدميني ، ومحمد بن سليمان الباغندي ، وعبد الله بن جامع الحلواني ، واللؤلؤي وغير واحد . وكان له اتساع في الرواية والحديث ، وحظ من العربية . وكان ملازما للسنة ، نافرا من البدعة . حدث عنه ابنه ، وجعفر بن نصر الخلدي . قال الفرغاني : وأدرك سهلا . وسمع منه حكايتين . قال : سمعته وهو يقول : من أصبح ولم يعتقد أنه يمسي في القبر ، لعبت به الشياطين طول يومه .\nقال : وسمعته يقول : الأكل على ثلاثة أصناف فآكل يأكل نورا ، وإيمانا ، من أول طعامه الى آخره . وآخر : يأكل طعاما . وآخر يأكل سرجينا . فأما الذي يأكل نورا وإيمانا من أول طعامه الى آخره : فالذي يمسي الله عز وجل عند كل لقمة ، ويحمده عند إساغتها . وأما الذي يأكل طعاما فالذي يسمي الله أول طعامه ، ويحمده في آخر .\nوأما الذي يأكل سرجينا : فالذي لا يذكر الله في أول طعامه ، ولا في آخره . أو كما قال . فإني كتبته من حفظي . قال الفرغاني : وتوفي سهل وهو صغير ابن عشر سنين . مولده سنة ثلاث وسبعين ومائتين . ووفاة سهل رضي الله تعالى عنه : سنة ثلاث وثمانين ومائتين . قال : وكان أبو عبد الله هذا ، عالما بمذهب مالك . شديد التعصب له . ووضع في مناقبه نحو عشرين جزءا . وقد طالعتها وانتقيت في هذا الكتاب في أخبار مالك عيونها . وقد أدخل جميع ما له فيها من كلام صاحب الاستيعاب ، في جامعه . وله كتاب في فضائل أهل المدينة ، والحجة . وكان ندب في أيام علي بن الجراح لتعقبه أهل مدينة الرسول صلى الله عليه وسلم . فأقام بها زمانا طويلا . ثم عاد الى العراق . وتقلد قضاء البصرة بلده ، سنين . ثم قصده أحد رؤسائها بمكروه كثير ، لوحشة جرت بينهما . فصرف عن القضاء . وقصد الوزير المهلبي الى الأهواز ، فشكا إليه أمره . فوعده بكل جميل ، ونوى صرفه الى القضاء ، فغير عليه . فعاد الى البصرة . فجرت له بها أقاصيص مع المعتزلة . فنبت به الدار ، وقصد بغداد سنة خمس وأربعين . فلقيه بها الشريف أبو عبد الله بن المراغي ، الصغير العلوي ، في بعض الطرق . فقال له : أنت تقول إن الله يرى يوم القيامة . وإن القرآن غير مخلوق . فقال : نعم .\nفبصق في وجهه . وقيل إنه لعنه وسبه ، أقبح سب . ففت ذلك في عضده ، وأعله وأحدث به ورما . وقيل إنه قال لولده : هذه علة لم أعتل بمثلها قط ، وأحسبها علة الموت . فإذا مت ، فلا تزدني على ثوبين تدرجني فيهما ، إدراجا بثمن أربعين درهما ، وتبخرهما بنصف أوقية عود ، وادفني عند قبر معروف ، فإنها بقعة مباركة . فمات رحمه الله تعالى ، في شهر ربيع الأول من السنة التي قدم فيها بغداد . وهي سنة خمس وأربعين المذكورة . وسنه اثنان وسبعون سنة . وقد تقدم مولده رحمه الله تعالى .",
+    "topo": [
+      {
+        "entity": "البصرة",
+        "URI": "@BASRA_477E304N_S@",
+        "cat": "G",
+        "count": 2
+      },
+      {
+        "entity": "العراق",
+        "URI": "@IRAQ_P@",
+        "cat": "X",
+        "count": 1
+      },
+      {
+        "entity": "الأهواز",
+        "URI": "@AHWAZ_486E313N_S@AHWAZ_486E313N_S@",
+        "cat": "X",
+        "count": 1
+      },
+      {
+        "entity": "البصرة",
+        "URI": "@BASRA_477E304N_S@",
+        "cat": "X",
+        "count": 1
+      },
+      {
+        "entity": "بغداد",
+        "URI": "@BAGHDAD_443E333N_S@",
+        "cat": "X",
+        "count": 2
+      }
+    ],
+    "min_date": 273,
+    "max_date": 343,
+    "birth": 273,
+    "death": null,
+    "same": [],
+    "context_added_from_neighboring_MIUs": false,
+    "ann": {
+      "monetary_info": [
+        {
+          "monetary_item_id": "0544QadiCiyad.TartibMadarik.481011185751.ID0001",
+          "exact_phrase_in_text_Arabic": "فقال لولده : هذه علة لم أعتل بمثلها قط ، وأحسبها علة الموت . فإذا مت ، فلا تزدني على ثوبين تدرجني فيهما ، إدراجا بثمن أربعين درهما ، وتبخرهما بنصف أوقية عود ، وادفني عند قبر معروف ، فإنها بقعة مباركة .",
+          "amount_of_money_in_digits": "40",
+          "currency_Arabic": "درهما",
+          "currency": "Dirham",
+          "year_of_transaction_Arabic": "سنة خمس وأربعين",
+          "year_of_transaction_in_digits": "45",
+          "other_years_Arabic": [
+            "سنة ثلاث وسبعين ومائتين",
+            "سنة ثلاث وثمانين ومائتين"
+          ],
+          "other_years_in_digits": [
+            "273",
+            "283"
+          ],
+          "location_of_transaction_Arabic": "بغداد",
+          "amount_of_item_in_transaction_Arabic": "ثوبين",
+          "payer_or_owner_Arabic": "ولده",
+          "payer_or_owner_categories_controlled": [],
+          "payer_or_owner_categories_free": [],
+          "payee_Arabic": "null",
+          "payee_categories_controlled": [],
+          "payee_categories_free": [],
+          "money_paid_for_Arabic": "ثوبين تدرجني فيهما",
+          "reason_of_transaction": "price of two shrouds for his burial",
+          "reason_categories_controlled": [
+            "price",
+            "clothing"
+          ],
+          "reason_categories_free": [
+            "funeral",
+            "shroud",
+            "burial_expenses"
+          ],
+          "year_of_transaction_approximate_Arabic": "سنة خمس وأربعين",
+          "year_of_transaction_approximate_in_digits": "45",
+          "year_evidence_type": "copied_from_main_2",
+          "year_evidence_quote": "null",
+          "year_review_required": false,
+          "year_review_reason": "null",
+          "place_of_transaction_approximate_Arabic": "بغداد",
+          "place_evidence_type": "copied_from_main_2",
+          "place_evidence_quote": "null",
+          "place_review_required": false,
+          "place_review_reason": "null",
+          "year_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "year_of_transaction_approximate_LLM_knowledge_in_digits": "null",
+          "year_LLM_knowledge_evidence_type": "not_sent",
+          "year_LLM_knowledge_evidence_quote": "null",
+          "year_LLM_knowledge_confidence": "null",
+          "year_LLM_knowledge_reason": "null",
+          "place_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "place_LLM_knowledge_evidence_type": "not_sent",
+          "place_LLM_knowledge_evidence_quote": "null",
+          "place_LLM_knowledge_confidence": "null",
+          "place_LLM_knowledge_reason": "null",
+          "year_of_transaction_final_Arabic": "سنة خمس وأربعين",
+          "year_of_transaction_final_in_digits": "45",
+          "year_of_transaction_final_source": "explicit",
+          "place_of_transaction_final_Arabic": "بغداد",
+          "place_of_transaction_final_source": "explicit",
+          "place_of_transaction_final_Arabic_name": "بغداد",
+          "place_of_transaction_final_Arabic_name_last_choice": "بغداد",
+          "place_of_transaction_final_Arabic_name_last_choice_place": "Baghdad",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city": "Baghdad",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_Arabic": "بغداد",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_basis": "same_city",
+          "place_of_transaction_final_Arabic_name_last_choice_place_region": "al-ʿIrāq",
+          "place_of_transaction_final_Arabic_name_last_choice_place_explanations": "The selected place is Baghdad (بغداد), a directly named city. This normalizes the supplied place annotation and does not independently verify the location of a monetary event. The interpreted place is Baghdad (بغداد), and the candidate is the same city.",
+          "place_of_transaction_final_map_id": "BAGHDAD_443E333N_S"
+        }
+      ]
+    }
+  },
+  "0571IbnCasakir.TarikhDimashq.927763291430": {
+    "cat": "BIO",
+    "head": {
+      "h1": "حرف الألف [الجزء الأول]",
+      "h2": "ذكر من اسمه أحمد ومحمد ms00660 والحاشر والمقفى والعاقب",
+      "page_tag": "PageV04P256"
+    },
+    "id": "6UQ4GJ",
+    "onom_full": "أيمن بن عبيد بن زيد",
+    "onom_items": {
+      "ism": [
+        "أيمن"
+      ],
+      "nas": [
+        "عبيد",
+        "زيد"
+      ]
+    },
+    "txt": "ومنهم أيمن بن عبيد بن زيد\nوهو ابن أم أيمن أخو أسامة لأمه\nأخبرنا أبو الحسن علي بن أحمد بن البقشلان أنبأ أبو الحسين بن الآبنوسي أنبأ عيسى بن علي أنبأ عبد الله بن محمد البغوي قال رأيت في كتاب محمد بن سعد أيمن بن عبيد بن زيد بن عمرو بن بلال بن أبي الحرباء بن قيس وأمه أم أيمن حاضنة النبي صلى الله عليه وسلم ومولاته واخوه لأمه أسامة بن زيد وكان ايمن فيمن ثبت يوم حنين مع رسول الله صلى الله عليه وسلم من أصحابه\nأخبرنا أبو الفتح يوسف بن عبد الواحد الماهاني أنا شجاع بن علي أنا أبو عبد الله بن مندة أنا محمد بن يعقوب نا أحمد نا يونس عن ابن إسحاق قال وممن شهد مع رسول الله صلى الله عليه وسلم حنينا من أهل بيته أيمن بن عبيد أخو بني عوف بن الخزرج وكانت أمه أم أيمن مولاة رسول الله صلى الله عليه وسلم وكان أخا أسامة بن زيد لأمه\nقال ابن مندة أيمن بن أم أيمن وهو أبو عبيد بن عمرو بن بلال بن أبي الحرباء بن قيس بن مالك بن سالم بن غنم بن عوف بن الخزرج أخو أسامة بن زيد لأمه أمهما أم أيمن حاضنة النبي صلى الله عليه وسلم قتل في عهد النبي صلى الله عليه وسلم يوم حنين وفيه نزلت وفي أصحابه { فمن كان يرجو لقاء ربه فليعمل عملا صالحا } الآية\nأخبرنا أبو الحسن علي بن أحمد بن البقشلان أنا أبو الحسين بن الآبنوسي أنا عيسى أنبأ عبد الله نا خلف بن هشام البزاز نا شريك عن منصور عن عطاء عن أيمن ابن أم أيمن رفعه قال لا قطع إلا في المجن وثمنه يومئذ دينار\nقال خلف عن شريك عن منصور عن عطاء وقال اسود بن عامر شاذان عن شريك عن منصور عن عطاء ومجاهد\nأخبرنا أبو الحسن علي بن أحمد بن الموحد أنا أبو الحسن بن الآبنوسي أنبأ عيسى بن علي أنبأ عبد الله بن محمد\nقال وحدثني مروان بن عبد الله نا أسود بن عامر عن شريك عن منصور عن عطاء ومجاهد عن أيمن عن النبي صلى الله عليه وسلم ونحوه\nورواه معاوية بن هشام القصار عن الثوري عن منصور عن مجاهد عن عطاء\nأخبرنا أبو الفتح يوسف بن عبد الواحد أنا شجاع بن علي أنا أبو عبد الله بن مندة أنبأ أحمد بن محمد بن زياد ومحمد بن يعقوب قالا أنا أحمد بن عبد الحميد الحارثي نا معاوية بن هشام نا سفيان الثوري عن منصور عن مجاهد عن عطاء عن أيمن الحبشي أن النبي صلى الله عليه وسلم قطع اليد في مجن وقيمته يومئذ دينار\nرواه غيرهما عن عكرمة فقال عن مجاهد وعن عطاء\nأخبرنا أبو الحسن علي بن أحمد الموحد نا أبو الحسين بن الآبنوسي أنبأ عيسى بن علي نا عبد الله بن محمد ثنا عمي نا محمد بن سعيد بن الأصبهاني عن معاوية بن هشام عن سفيان عن منصور عن مجاهد وعن عطاء عن أيمن عن النبي صلى الله عليه وسلم وذكر الحديث\nأخبرنا أبو الفتح الماهاني أنا شجاع المصلي أنا أبو عبد الله بن مندة أنا محمد بن عبد الله بن يوسف حدثنا عبد الله بن أحمد بن حنبل قال وجدت في كتاب أبي بخط يده حدثني محمد بن إدريس الشافعي قال وقد روى شريك حديث مجاهد عن أيمن بن أم أيمن أخي أسامة لأمه فقلت لا أعلم أن بأصحابنا أيمن أخو أسامة قتل مع النبي صلى الله عليه وسلم يوم حنين قبل مولد مجاهد ولم يبق بعد النبي صلى الله عليه وسلم فيحدث عنه",
+    "topo": [],
+    "min_date": null,
+    "max_date": null,
+    "birth": null,
+    "death": null,
+    "same": [],
+    "context_added_from_neighboring_MIUs": false,
+    "ann": {
+      "monetary_info": [
+        {
+          "monetary_item_id": "0571IbnCasakir.TarikhDimashq.927763291430.ID0001",
+          "exact_phrase_in_text_Arabic": "أخبرنا أبو الحسن علي بن أحمد بن البقشلان أنا أبو الحسين بن الآبنوسي أنا عيسى أنبأ عبد الله نا خلف بن هشام البزاز نا شريك عن منصور عن عطاء عن أيمن ابن أم أيمن رفعه قال لا قطع إلا في المجن وثمنه يومئذ دينار",
+          "amount_of_money_in_digits": "1",
+          "currency_Arabic": "دينار",
+          "currency": "Dinar",
+          "year_of_transaction_Arabic": "null",
+          "year_of_transaction_in_digits": "null",
+          "other_years_Arabic": [],
+          "other_years_in_digits": [],
+          "location_of_transaction_Arabic": "null",
+          "amount_of_item_in_transaction_Arabic": "المجن",
+          "payer_or_owner_Arabic": "null",
+          "payer_or_owner_categories_controlled": [],
+          "payer_or_owner_categories_free": [],
+          "payee_Arabic": "null",
+          "payee_categories_controlled": [],
+          "payee_categories_free": [],
+          "money_paid_for_Arabic": "المجن",
+          "reason_of_transaction": "price of a shield",
+          "reason_categories_controlled": [
+            "price",
+            "other"
+          ],
+          "reason_categories_free": [
+            "weapon",
+            "shield"
+          ],
+          "year_of_transaction_approximate_Arabic": "null",
+          "year_of_transaction_approximate_in_digits": "null",
+          "year_evidence_type": "copied_from_main_2",
+          "year_evidence_quote": "null",
+          "year_review_required": false,
+          "year_review_reason": "null",
+          "place_of_transaction_approximate_Arabic": "null",
+          "place_evidence_type": "copied_from_main_2",
+          "place_evidence_quote": "null",
+          "place_review_required": false,
+          "place_review_reason": "null",
+          "year_of_transaction_approximate_LLM_knowledge_Arabic": "سنة ثمان للهجرة",
+          "year_of_transaction_approximate_LLM_knowledge_in_digits": "8",
+          "year_LLM_knowledge_evidence_type": "biographical_proxy",
+          "year_LLM_knowledge_evidence_quote": "قتل في عهد النبي صلى الله عليه وسلم يوم حنين",
+          "year_LLM_knowledge_confidence": 0.5,
+          "year_LLM_knowledge_reason": "The reported transaction is narrated from Ayman, whose death at Hunayn provides a last-resort terminus by 8 AH for an event he could report.",
+          "place_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "place_LLM_knowledge_evidence_type": "none",
+          "place_LLM_knowledge_evidence_quote": "null",
+          "place_LLM_knowledge_confidence": "null",
+          "place_LLM_knowledge_reason": "null",
+          "year_of_transaction_final_Arabic": "سنة ثمان للهجرة",
+          "year_of_transaction_final_in_digits": "8",
+          "year_of_transaction_final_source": "LLM_knowledge_gpt56terra",
+          "place_of_transaction_final_Arabic": "null",
+          "place_of_transaction_final_source": "null",
+          "place_of_transaction_final_Arabic_name": "null",
+          "place_of_transaction_final_Arabic_name_last_choice": "null",
+          "place_of_transaction_final_Arabic_name_last_choice_place": "null",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city": "null",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_Arabic": "null",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_basis": "null",
+          "place_of_transaction_final_Arabic_name_last_choice_place_region": "null",
+          "place_of_transaction_final_Arabic_name_last_choice_place_explanations": "The input place is null; this normalization pass does not select a new place from other fields.",
+          "place_of_transaction_final_map_id": "null"
+        },
+        {
+          "monetary_item_id": "0571IbnCasakir.TarikhDimashq.927763291430.ID0002",
+          "exact_phrase_in_text_Arabic": "أخبرنا أبو الفتح يوسف بن عبد الواحد أنا شجاع بن علي أنا أبو عبد الله بن مندة أنبأ أحمد بن محمد بن زياد ومحمد بن يعقوب قالا أنا أحمد بن عبد الحميد الحارثي نا معاوية بن هشام نا سفيان الثوري عن منصور عن مجاهد عن عطاء عن أيمن الحبشي أن النبي صلى الله عليه وسلم قطع اليد في مجن وقيمته يومئذ دينار",
+          "amount_of_money_in_digits": "1",
+          "currency_Arabic": "دينار",
+          "currency": "Dinar",
+          "year_of_transaction_Arabic": "null",
+          "year_of_transaction_in_digits": "null",
+          "other_years_Arabic": [],
+          "other_years_in_digits": [],
+          "location_of_transaction_Arabic": "null",
+          "amount_of_item_in_transaction_Arabic": "مجن",
+          "payer_or_owner_Arabic": "null",
+          "payer_or_owner_categories_controlled": [],
+          "payer_or_owner_categories_free": [],
+          "payee_Arabic": "null",
+          "payee_categories_controlled": [],
+          "payee_categories_free": [],
+          "money_paid_for_Arabic": "مجن",
+          "reason_of_transaction": "price of a shield",
+          "reason_categories_controlled": [
+            "price",
+            "other"
+          ],
+          "reason_categories_free": [
+            "weapon",
+            "shield"
+          ],
+          "year_of_transaction_approximate_Arabic": "null",
+          "year_of_transaction_approximate_in_digits": "null",
+          "year_evidence_type": "copied_from_main_2",
+          "year_evidence_quote": "null",
+          "year_review_required": false,
+          "year_review_reason": "null",
+          "place_of_transaction_approximate_Arabic": "null",
+          "place_evidence_type": "copied_from_main_2",
+          "place_evidence_quote": "null",
+          "place_review_required": false,
+          "place_review_reason": "null",
+          "year_of_transaction_approximate_LLM_knowledge_Arabic": "سنة ثمان للهجرة",
+          "year_of_transaction_approximate_LLM_knowledge_in_digits": "8",
+          "year_LLM_knowledge_evidence_type": "biographical_proxy",
+          "year_LLM_knowledge_evidence_quote": "قتل في عهد النبي صلى الله عليه وسلم يوم حنين",
+          "year_LLM_knowledge_confidence": 0.5,
+          "year_LLM_knowledge_reason": "The reported transaction is narrated from Ayman, whose death at Hunayn provides a last-resort terminus by 8 AH for an event he could report.",
+          "place_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "place_LLM_knowledge_evidence_type": "none",
+          "place_LLM_knowledge_evidence_quote": "null",
+          "place_LLM_knowledge_confidence": "null",
+          "place_LLM_knowledge_reason": "null",
+          "year_of_transaction_final_Arabic": "سنة ثمان للهجرة",
+          "year_of_transaction_final_in_digits": "8",
+          "year_of_transaction_final_source": "LLM_knowledge_gpt56terra",
+          "place_of_transaction_final_Arabic": "null",
+          "place_of_transaction_final_source": "null",
+          "place_of_transaction_final_Arabic_name": "null",
+          "place_of_transaction_final_Arabic_name_last_choice": "null",
+          "place_of_transaction_final_Arabic_name_last_choice_place": "null",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city": "null",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_Arabic": "null",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_basis": "null",
+          "place_of_transaction_final_Arabic_name_last_choice_place_region": "null",
+          "place_of_transaction_final_Arabic_name_last_choice_place_explanations": "The input place is null; this normalization pass does not select a new place from other fields.",
+          "place_of_transaction_final_map_id": "null"
+        }
+      ]
+    }
+  },
+  "0808IbnKhaldun.Tarikh.733332141063": {
+    "cat": "CHR",
+    "head": {
+      "h1": "الكتاب الثاني ويشتمل: أخبار العرب وأجيالهم ودولهم منذ مبدإ الخليقة الى هذا العهد",
+      "h2": "الطبقة الثانية من العرب وهم العرب المستعربة وذكر أنسابهم وأيامهم وملوكهم والإلمام ببعض الدول التي كانت على عهدهم",
+      "h3": "(ابتداء دولة العبيديين)",
+      "h4": "حج ملك التكرور",
+      "page_tag": "PageV05P494"
+    },
+    "id": "FK54NJ",
+    "onom_full": null,
+    "onom_items": null,
+    "txt": "كان ملك السودان بصحراء المغرب في الإقليم الأول والثاني منقسما بين أمم من السودان . أولهم مما يلي البحر المحيط أمة صوصو وكانوا مستولين على غانة ودخلوا في الإسلام أيام الفتح . وذكر صاحب كتاب زجار في الجغرافيا أن بني صالح من بني عبد الله بن الحسن بن الحسن كانت لهم بها دولة وملك عظيم . ولم يقع لنا في تحقيق هذا الخبر أكثر من هذا وصالح من بني حسن مجهول وأهل غانة منكرون أن يكون عليهم ملك لأحد غير صوصو .\n\nثم يلي أمة صوصو أمة مالي من شرقهم وكرسي ملكهم بمدينة بني . ثم من بعدهم شرقا عنهم أمة كوكو ثم التكرور بعدهم . وفيما بينهم وبين النوبة أمة كانم وغيرها . وتحولت الأحوال باستمرار العصور فاستولى أهل مالي على ما وراءهم وبين أيديهم من بلاد صوصو وكوكو وآخر ما استولوا عليه بلاد التكرور . واستفحل ملكهم إلى الغاية وأصبحت مدينتهم بني حاضرة بلاد السودان بالمغرب ودخلوا في دين الإسلام منذ حين من السنين .\n\nوحج جماعة من ملوكهم وأول من حج منهم برمندار . وسمعت في ضبطه من بعض فضلائهم برمند أنه وسبيله في الحج هي التي اقتفاها ملوكهم من بعده . ثم حج منهم منسا ولي بن ماري جاطة أيام الظاهر بيبرس . وحج بعده منهم مولاهم صاكوره وكان تغلب على ملكهم وهو الذي افتتح مدينة كوكو ثم حج أيام الناصر . وحج من بعده منهم منسا موسى حسبما ذلك مذكور في أخبارهم عند دول البربر عند ذكر صنهاجة ودولة لمتونة من شعوبهم .\n\nولما خرج منسا موسى من بلاد المغرب للحج سلك على طريق الصحراء وخرج عند الأهرام بمصر . وأهدى إلى الناصر هدية حفيلة يقال أن فيها خمسين ألف دينار . وأنزله بقصر عند القرافة الكبرى وأقطعه إياها . ولقيه السلطان بمجلسه وحدثه ووصله وزوده وقرب إليه الخيل والهجن وبعث معه الأمراء يقومون بخدمته إلى أن قضى فرضه سنة أربع وعشرين .\n\nورجع فأصابته في طريقه بالحجاز نكبة تخلصه منها أجله . وذلك أنه ضل في الطريق عن المحمل والركب وانفرد بقومه عن العرب وهي كلها مجاهل لهم . فلم يهتدوا إلى عمران ولا وقفوا على مورد وساروا على السمت إلى أن نفذوا عند السويس وهم يأكلون لحم الحيتان إذا وجدوها . والأعراب تتخطفهم من أطرافهم إلى أن خلصوا .\n\nثم جدد السلطان له الكرامة ووسع له في الحباء . وكان أعد لنفقته من بلاده فيما يقال مائة حمل من التبر في كل حمل ثلاثة قناطير . فنفدت كلها وأعجزته النفقة فاقترض من أعيان التجار . وكان في صحبته منهم بنو الكويك فاقرضوه خمسين ألف دينار واتباع منهم القصر الذي أقطعه السلطان وأمضى له ذلك . وبعث سراج الدين بن الكويك معه وزيره يرد له منه ما أقرضه من المال .\n\nفهلك هنالك وأتبعه سراج الدين آخرا بابنه فمات هنالك . وجاء ابنه فخر الدين أبو جعفر بالبعض وهلك منسا موسى قبل وفاته فلم يظفروا منه بشيء انتهى . والله سبحانه وتعالى أعلم .",
+    "topo": [
+      {
+        "entity": "السودان",
+        "URI": "",
+        "cat": "X",
+        "count": 21
+      },
+      {
+        "entity": "المغرب",
+        "URI": "@MAGHRIB_P@",
+        "cat": "X",
+        "count": 21
+      },
+      {
+        "entity": "غانة",
+        "URI": "",
+        "cat": "X",
+        "count": 14
+      },
+      {
+        "entity": "النوبة",
+        "URI": "",
+        "cat": "X",
+        "count": 7
+      },
+      {
+        "entity": "وكوكو",
+        "URI": "",
+        "cat": "X",
+        "count": 7
+      },
+      {
+        "entity": "التكرور",
+        "URI": "",
+        "cat": "X",
+        "count": 7
+      },
+      {
+        "entity": "كوكو",
+        "URI": "",
+        "cat": "G",
+        "count": 7
+      },
+      {
+        "entity": "الصحراء",
+        "URI": "@@",
+        "cat": "X",
+        "count": 7
+      },
+      {
+        "entity": "الأهرام",
+        "URI": "",
+        "cat": "X",
+        "count": 7
+      },
+      {
+        "entity": "مصر",
+        "URI": "@MISR_P@",
+        "cat": "X",
+        "count": 7
+      },
+      {
+        "entity": "القرافة الكبرى",
+        "URI": "",
+        "cat": "X",
+        "count": 7
+      },
+      {
+        "entity": "الحجاز",
+        "URI": "@HIJAZ_P@",
+        "cat": "X",
+        "count": 7
+      }
+    ],
+    "min_date": -46,
+    "max_date": 24,
+    "birth": null,
+    "death": null,
+    "same": [],
+    "context_added_from_neighboring_MIUs": false,
+    "ann": {
+      "monetary_info": [
+        {
+          "monetary_item_id": "0808IbnKhaldun.Tarikh.733332141063.ID0001",
+          "exact_phrase_in_text_Arabic": "وأهدى إلى الناصر هدية حفيلة يقال أن فيها خمسين ألف دينار .",
+          "amount_of_money_in_digits": "50000",
+          "currency_Arabic": "دينار",
+          "currency": "dinar",
+          "year_of_transaction_Arabic": "null",
+          "year_of_transaction_in_digits": "null",
+          "other_years_Arabic": [
+            "سنة أربع وعشرين"
+          ],
+          "other_years_in_digits": [
+            "24"
+          ],
+          "location_of_transaction_Arabic": "مصر",
+          "amount_of_item_in_transaction_Arabic": "null",
+          "payer_or_owner_Arabic": "منسا موسى",
+          "payer_or_owner_categories_controlled": [
+            "king"
+          ],
+          "payer_or_owner_categories_free": [
+            "king",
+            "king_of_mali"
+          ],
+          "payee_Arabic": "الناصر",
+          "payee_categories_controlled": [
+            "king"
+          ],
+          "payee_categories_free": [
+            "sultan",
+            "king"
+          ],
+          "money_paid_for_Arabic": "هدية حفيلة",
+          "reason_of_transaction": "gift to the sultan during his pilgrimage journey",
+          "reason_categories_controlled": [
+            "remuneration"
+          ],
+          "reason_categories_free": [
+            "gift",
+            "diplomatic_gift"
+          ],
+          "year_of_transaction_approximate_Arabic": "قضى فرضه سنة أربع وعشرين .",
+          "year_of_transaction_approximate_in_digits": "24",
+          "year_evidence_type": "direct_event",
+          "year_evidence_quote": "قضى فرضه سنة أربع وعشرين .",
+          "year_review_required": false,
+          "year_review_reason": "null",
+          "place_of_transaction_approximate_Arabic": "مصر",
+          "place_evidence_type": "copied_from_main",
+          "place_evidence_quote": "مصر",
+          "place_review_required": false,
+          "place_review_reason": "null",
+          "year_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "year_of_transaction_approximate_LLM_knowledge_in_digits": "null",
+          "year_LLM_knowledge_evidence_type": "not_sent",
+          "year_LLM_knowledge_evidence_quote": "null",
+          "year_LLM_knowledge_confidence": "null",
+          "year_LLM_knowledge_reason": "null",
+          "place_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "place_LLM_knowledge_evidence_type": "not_sent",
+          "place_LLM_knowledge_evidence_quote": "null",
+          "place_LLM_knowledge_confidence": "null",
+          "place_LLM_knowledge_reason": "null",
+          "year_of_transaction_final_Arabic": "قضى فرضه سنة أربع وعشرين .",
+          "year_of_transaction_final_in_digits": "24",
+          "year_of_transaction_final_source": "approximate",
+          "place_of_transaction_final_Arabic": "مصر",
+          "place_of_transaction_final_source": "explicit",
+          "place_of_transaction_final_Arabic_name": "مصر",
+          "place_of_transaction_final_Arabic_name_last_choice": "مصر",
+          "place_of_transaction_final_Arabic_name_last_choice_place": "Miṣr (Egypt)",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city": "Fustat",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_Arabic": "فسطاط",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_basis": "region_representative",
+          "place_of_transaction_final_Arabic_name_last_choice_place_region": "Miṣr (Egypt)",
+          "place_of_transaction_final_Arabic_name_last_choice_place_explanations": "Source annotation: مصر. Selected Arabic referent: مصر. Under the approved Egypt/Misr convention, use Fustat as the fixed representative of Miṣr (Egypt). A city reading of Misr as Fustat and an area reading both permit this map marker; possible Cairo/Fustat or city/area uncertainty is retained rather than treated as an exact city identification. Basis: regional representative. Map ID: FUSTAT_312E300N_S.",
+          "place_of_transaction_final_map_id": "FUSTAT_312E300N_S"
+        },
+        {
+          "monetary_item_id": "0808IbnKhaldun.Tarikh.733332141063.ID0002",
+          "exact_phrase_in_text_Arabic": "وكان أعد لنفقته من بلاده فيما يقال مائة حمل من التبر في كل حمل ثلاثة قناطير .",
+          "amount_of_money_in_digits": "null",
+          "currency_Arabic": "تبر",
+          "currency": "gold",
+          "year_of_transaction_Arabic": "null",
+          "year_of_transaction_in_digits": "null",
+          "other_years_Arabic": [
+            "سنة أربع وعشرين"
+          ],
+          "other_years_in_digits": [
+            "24"
+          ],
+          "location_of_transaction_Arabic": "null",
+          "amount_of_item_in_transaction_Arabic": "مائة حمل من التبر في كل حمل ثلاثة قناطير",
+          "payer_or_owner_Arabic": "منسا موسى",
+          "payer_or_owner_categories_controlled": [
+            "king"
+          ],
+          "payer_or_owner_categories_free": [
+            "king",
+            "pilgrim"
+          ],
+          "payee_Arabic": "null",
+          "payee_categories_controlled": [],
+          "payee_categories_free": [],
+          "money_paid_for_Arabic": "لنفقته",
+          "reason_of_transaction": "personal travel funds prepared for pilgrimage expenses",
+          "reason_categories_controlled": [
+            "wealth",
+            "travel"
+          ],
+          "reason_categories_free": [
+            "stored_wealth",
+            "travel_expenses"
+          ],
+          "year_of_transaction_approximate_Arabic": "قضى فرضه سنة أربع وعشرين .",
+          "year_of_transaction_approximate_in_digits": "24",
+          "year_evidence_type": "direct_event",
+          "year_evidence_quote": "قضى فرضه سنة أربع وعشرين .",
+          "year_review_required": false,
+          "year_review_reason": "null",
+          "place_of_transaction_approximate_Arabic": "وكان أعد لنفقته من بلاده فيما يقال مائة حمل من التبر في كل حمل ثلاثة قناطير .",
+          "place_evidence_type": "direct_event",
+          "place_evidence_quote": "وكان أعد لنفقته من بلاده فيما يقال مائة حمل من التبر في كل حمل ثلاثة قناطير .",
+          "place_review_required": false,
+          "place_review_reason": "null",
+          "year_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "year_of_transaction_approximate_LLM_knowledge_in_digits": "null",
+          "year_LLM_knowledge_evidence_type": "not_sent",
+          "year_LLM_knowledge_evidence_quote": "null",
+          "year_LLM_knowledge_confidence": "null",
+          "year_LLM_knowledge_reason": "null",
+          "place_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "place_LLM_knowledge_evidence_type": "not_sent",
+          "place_LLM_knowledge_evidence_quote": "null",
+          "place_LLM_knowledge_confidence": "null",
+          "place_LLM_knowledge_reason": "null",
+          "year_of_transaction_final_Arabic": "قضى فرضه سنة أربع وعشرين .",
+          "year_of_transaction_final_in_digits": "24",
+          "year_of_transaction_final_source": "approximate",
+          "place_of_transaction_final_Arabic": "وكان أعد لنفقته من بلاده فيما يقال مائة حمل من التبر في كل حمل ثلاثة قناطير .",
+          "place_of_transaction_final_source": "approximate",
+          "place_of_transaction_final_Arabic_name": "null",
+          "place_of_transaction_final_Arabic_name_last_choice": "null",
+          "place_of_transaction_final_Arabic_name_last_choice_place": "null",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city": "null",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_Arabic": "null",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_basis": "null",
+          "place_of_transaction_final_Arabic_name_last_choice_place_region": "null",
+          "place_of_transaction_final_Arabic_name_last_choice_place_explanations": "The annotation refers only to the payer's بلاد, without naming a geographical place. No location can be normalized from this wording. No map point is assigned because a single geographical identity could not be established from the supplied place annotation.",
+          "place_of_transaction_final_map_id": "null"
+        },
+        {
+          "monetary_item_id": "0808IbnKhaldun.Tarikh.733332141063.ID0003",
+          "exact_phrase_in_text_Arabic": "وكان في صحبته منهم بنو الكويك فاقرضوه خمسين ألف دينار واتباع منهم القصر الذي أقطعه السلطان وأمضى له ذلك .",
+          "amount_of_money_in_digits": "50000",
+          "currency_Arabic": "دينار",
+          "currency": "dinar",
+          "year_of_transaction_Arabic": "null",
+          "year_of_transaction_in_digits": "null",
+          "other_years_Arabic": [
+            "سنة أربع وعشرين"
+          ],
+          "other_years_in_digits": [
+            "24"
+          ],
+          "location_of_transaction_Arabic": "null",
+          "amount_of_item_in_transaction_Arabic": "null",
+          "payer_or_owner_Arabic": "بنو الكويك",
+          "payer_or_owner_categories_controlled": [
+            "merchant"
+          ],
+          "payer_or_owner_categories_free": [
+            "merchants",
+            "money_lenders"
+          ],
+          "payee_Arabic": "منسا موسى",
+          "payee_categories_controlled": [
+            "king"
+          ],
+          "payee_categories_free": [
+            "king",
+            "pilgrim"
+          ],
+          "money_paid_for_Arabic": "لنفقته",
+          "reason_of_transaction": "loan to cover his expenses after his own funds were exhausted",
+          "reason_categories_controlled": [
+            "debt",
+            "travel"
+          ],
+          "reason_categories_free": [
+            "loan",
+            "travel_expenses"
+          ],
+          "year_of_transaction_approximate_Arabic": "قضى فرضه سنة أربع وعشرين .",
+          "year_of_transaction_approximate_in_digits": "24",
+          "year_evidence_type": "direct_event",
+          "year_evidence_quote": "قضى فرضه سنة أربع وعشرين .",
+          "year_review_required": false,
+          "year_review_reason": "null",
+          "place_of_transaction_approximate_Arabic": "ولما خرج منسا موسى من بلاد المغرب للحج سلك على طريق الصحراء وخرج عند الأهرام بمصر .",
+          "place_evidence_type": "direct_event",
+          "place_evidence_quote": "ولما خرج منسا موسى من بلاد المغرب للحج سلك على طريق الصحراء وخرج عند الأهرام بمصر .",
+          "place_review_required": false,
+          "place_review_reason": "null",
+          "year_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "year_of_transaction_approximate_LLM_knowledge_in_digits": "null",
+          "year_LLM_knowledge_evidence_type": "not_sent",
+          "year_LLM_knowledge_evidence_quote": "null",
+          "year_LLM_knowledge_confidence": "null",
+          "year_LLM_knowledge_reason": "null",
+          "place_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "place_LLM_knowledge_evidence_type": "not_sent",
+          "place_LLM_knowledge_evidence_quote": "null",
+          "place_LLM_knowledge_confidence": "null",
+          "place_LLM_knowledge_reason": "null",
+          "year_of_transaction_final_Arabic": "قضى فرضه سنة أربع وعشرين .",
+          "year_of_transaction_final_in_digits": "24",
+          "year_of_transaction_final_source": "approximate",
+          "place_of_transaction_final_Arabic": "ولما خرج منسا موسى من بلاد المغرب للحج سلك على طريق الصحراء وخرج عند الأهرام بمصر .",
+          "place_of_transaction_final_source": "approximate",
+          "place_of_transaction_final_Arabic_name": "بلاد المغرب, الأهرام, مصر",
+          "place_of_transaction_final_Arabic_name_last_choice": "الأهرام",
+          "place_of_transaction_final_Arabic_name_last_choice_place": "Giza",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city": "al-Ǧīzaŧ",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_Arabic": "الجيزة",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_basis": "same_city",
+          "place_of_transaction_final_Arabic_name_last_choice_place_region": "Miṣr (Egypt)",
+          "place_of_transaction_final_Arabic_name_last_choice_place_explanations": "The annotation names the pyramids in Egypt. Identifying these as the Giza pyramids and using Giza as their nearby city is a historical-geographical inference, not an exact location stated in the annotation. The interpreted place is Giza (الجيزة), matching the candidate al-Jiza (JIZA_312E300N_S). Cairo is a distinct metropole record and is not selected.",
+          "place_of_transaction_final_map_id": "JIZA_312E300N_S"
+        }
+      ]
+    }
+  },
+  "0630IbnAthirCizzDin.Kamil.537357471642": {
+    "cat": "CHR",
+    "head": {
+      "h1": "ثم دخلت سنة اثنتين وستين",
+      "h2": "ذكر وفد أهل المدينة إلي الشام",
+      "page_tag": "PageV03P448"
+    },
+    "id": "NL6IG9",
+    "onom_full": null,
+    "onom_items": null,
+    "txt": "لما ولي الوليد الحجاز أقام يريد غرة ابن الزبير فلا يجده إلا محترزا ممتنعا وثار نجده بن عامر النخعي باليمامة حين قتل الحسين وثار ابن الزبير بالحجاز . وكان الوليد يفيض من المعرف ويفيض معه سائر الناس وابن الزبير واقف في أصحابه ثم يفيض ابن الزبير بأصحابه ونجدة بأصحابه . وكان نجدة يلقي ابن الزبير فيكثر حتى ظن الناس أنه سيبايعه . ثم إن الزبير عمل بالمكر في أمر الوليد فكتب إلي يزيد إنك بعثت إلينا رجلا أخرق لا ينجد لرشد ولا يرعوي لعظة الحكيم فلو بعثت رجلا سهل الخلق رجوت أن يسهل من الأمور ما استوعر منها وأن يجتمع ما تفرق . فعزل يزيد الوليد وولي عثمان بن محمد بن أبي سفيان وهو فتي غر حدث لم يجرب الأمور ولم يحنكه السن لا يكاد ينظر في شيء من سلطانه ولا عمله . فبعث إلي يزيد وفدا من أهل المدينة فيهم عبد الله بن حنظلة غسيل الملائكة وعبد الله بن أبي عمرو بن حفص بن المغيرة المخزومي والمنذر بن الزبير ورجالا كثيرة من أشراف أهل المدينة . فقدموا علي يزيد فأكرمهم وأحسن إليهم وأعظم جوائزهم . فأعطي عبد الله بن حنظلة وكان شريفا فاضلا عابدا سيدا مائة ألف درهم وكان معه ثمانية بنين فأعطي كل ولد عشرة آلاف . فلما رجعوا قدموا المدينة كلهم إلا المنذر بن الزبير فإنه قدم العراق علي ابن زياد وكان يزيد قد اجازه بمائة ألف . فلما قدم أولئك النفر الوفد المدينة قاموا فيهم فأظهروا شتم يزيد وعيبه وقالوا قدمنا من عند رجل ليس له دين يشرب الخمر ويضرب بالطنابير ويعزف عنده القيان ويلعب الكلاب ويسمر عنده الخراب وهم اللصوص . وإنا نشهدكم أنا قد خلعناه . وقام عبد الله بن حنظلة الغسيل فقال جئتكم من عند رجل لو لم أجد إلا بني هؤلاء لجاهدته بهم وقد أعطاني وأكرمني وما قبلت منه عطاءه إلا لأتقوى به . فخلعه الناس وبايعوا عبد الله بن حنظلة الغسيل علي خلع يزيد وولوه عليهم . وأما المنذر بن الزبير فإنه قدم علي ابن زياد فأكرمه وأحسن إليه وكان صديق زياد . فأتاه كتاب يزيد حيث بلغه أمر المدينة يأمره بحبس المنذر فكره ذلك لأنه ضيفه وصديق أبيه . فدعاه وأخبره بالكتاب فقال له إاذ اجتمع الناس عندي فقم وقل ائذن لي لأنصرف إلي بلادي . فإذا قلت بل تقم عندي فلك الكرامة والمواساة فقل إن لي ضيعة وشغلا ولا أجد بدا لي من الانصراف فتلحق بأهلك . فلما اجتمع الناس علي ابن زياد فعل المنذر ذلك فأذن له في الانصراف فقدم المدينة . فكان ممن يحرض الناس علي يزيد وقال إنه قد أجازني بمائة ألف ولا يمنعني ما صنع بي أن أخبركم خبره وأصدقكم عنه . والله إنه ليشرب الخمر والله إنه ليسكر حتى يدع الصلاة وعابه بمثل ما عابه به أصحابه وأشد . فبعث يزيد النعمان بن بشير الأنصاري وقال له إن عدد الناس بالمدينة قومك فإنهم ما يمنعهم شيء عما يريدون . فإنهم إن لم ينهضوا في هذا الأمر لم يجترئ الناس علي خلافي . فأقبل النعمان فأتي قومه فأمرهم بلزوم الطاعة وخوفهم الفتنة . وقال لهم إنكم لا طاقة لكم بأهل الشام . فقال عبد الله بن مطيع العدوي يا نعمان ما عملك علي فساد ما أصلح الله من أمرنا وتفريق جماعتنا . فقال النعمان والله كأني بك لو نزل بك الجموع ودارت رحى الموت بين الفريقين قد ركبت بغلتك إلي مكة وخلفت هؤلاء المساكين يعني الأنصار يقتلون في سككهم ومساجدهم وعلي أبواب دورهم . فعصاه الناس وانصرف وكان الأمر كما قال .",
+    "topo": [
+      {
+        "entity": "الحجاز",
+        "URI": "@HIJAZ_P@",
+        "cat": "X",
+        "count": 2
+      },
+      {
+        "entity": "اليمامة",
+        "URI": "@YAMAMA_467E240N_R@",
+        "cat": "X",
+        "count": 1
+      },
+      {
+        "entity": "المدينة",
+        "URI": "@MADINA_396E244N_S@",
+        "cat": "X",
+        "count": 7
+      },
+      {
+        "entity": "العراق",
+        "URI": "@IRAQ_P@",
+        "cat": "X",
+        "count": 1
+      },
+      {
+        "entity": "الشام",
+        "URI": "@SHAM_P@",
+        "cat": "X",
+        "count": 1
+      },
+      {
+        "entity": "مكة",
+        "URI": "@MAKKA_398E213N_S@",
+        "cat": "X",
+        "count": 1
+      }
+    ],
+    "min_date": null,
+    "max_date": null,
+    "birth": null,
+    "death": null,
+    "same": [],
+    "context_added_from_neighboring_MIUs": false,
+    "ann": {
+      "monetary_info": [
+        {
+          "monetary_item_id": "0630IbnAthirCizzDin.Kamil.537357471642.ID0001",
+          "exact_phrase_in_text_Arabic": "فأعطي عبد الله بن حنظلة وكان شريفا فاضلا عابدا سيدا مائة ألف درهم وكان معه ثمانية بنين فأعطي كل ولد عشرة آلاف .",
+          "amount_of_money_in_digits": "100000",
+          "currency_Arabic": "درهم",
+          "currency": "dirham",
+          "year_of_transaction_Arabic": "null",
+          "year_of_transaction_in_digits": "null",
+          "other_years_Arabic": [],
+          "other_years_in_digits": [],
+          "location_of_transaction_Arabic": "null",
+          "amount_of_item_in_transaction_Arabic": "null",
+          "payer_or_owner_Arabic": "يزيد",
+          "payer_or_owner_categories_controlled": [
+            "caliph"
+          ],
+          "payer_or_owner_categories_free": [
+            "caliph"
+          ],
+          "payee_Arabic": "عبد الله بن حنظلة",
+          "payee_categories_controlled": [],
+          "payee_categories_free": [],
+          "money_paid_for_Arabic": "جوائزهم",
+          "reason_of_transaction": "financial reward/gift from the caliph",
+          "reason_categories_controlled": [
+            "remuneration"
+          ],
+          "reason_categories_free": [
+            "gift",
+            "reward"
+          ],
+          "year_of_transaction_approximate_Arabic": "ثم دخلت سنة اثنتين وستين",
+          "year_of_transaction_approximate_in_digits": "62",
+          "year_evidence_type": "header",
+          "year_evidence_quote": "ثم دخلت سنة اثنتين وستين",
+          "year_review_required": false,
+          "year_review_reason": "null",
+          "place_of_transaction_approximate_Arabic": "الشام",
+          "place_evidence_type": "header",
+          "place_evidence_quote": "ذكر وفد أهل المدينة إلي الشام",
+          "place_review_required": false,
+          "place_review_reason": "null",
+          "year_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "year_of_transaction_approximate_LLM_knowledge_in_digits": "null",
+          "year_LLM_knowledge_evidence_type": "not_sent",
+          "year_LLM_knowledge_evidence_quote": "null",
+          "year_LLM_knowledge_confidence": "null",
+          "year_LLM_knowledge_reason": "null",
+          "place_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "place_LLM_knowledge_evidence_type": "not_sent",
+          "place_LLM_knowledge_evidence_quote": "null",
+          "place_LLM_knowledge_confidence": "null",
+          "place_LLM_knowledge_reason": "null",
+          "year_of_transaction_final_Arabic": "ثم دخلت سنة اثنتين وستين",
+          "year_of_transaction_final_in_digits": "62",
+          "year_of_transaction_final_source": "approximate",
+          "place_of_transaction_final_Arabic": "الشام",
+          "place_of_transaction_final_source": "approximate",
+          "place_of_transaction_final_Arabic_name": "الشام",
+          "place_of_transaction_final_Arabic_name_last_choice": "الشام",
+          "place_of_transaction_final_Arabic_name_last_choice_place": "al-Sham (Greater Syria)",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city": "Damascus",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_Arabic": "دمشق",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_basis": "region_representative",
+          "place_of_transaction_final_Arabic_name_last_choice_place_region": "al-Šām (Greater Syria)",
+          "place_of_transaction_final_Arabic_name_last_choice_place_explanations": "The selected place name is الشام, normalized as the historical region of al-Sham (Greater Syria). This preserves the supplied annotation and does not independently locate or verify the monetary event. The interpreted area is assigned to al-Šām (Greater Syria). Its fixed approved representative is Damascus (دمشق); Python applied the approved table after interpretation. This marker is a regional proxy. Damascus (دمشق) is the fixed representative of al-Šām (Greater Syria); the marker represents the area rather than an exact event location.",
+          "place_of_transaction_final_map_id": "DIMASHQ_363E335N_S"
+        },
+        {
+          "monetary_item_id": "0630IbnAthirCizzDin.Kamil.537357471642.ID0002",
+          "exact_phrase_in_text_Arabic": "فأعطي عبد الله بن حنظلة وكان شريفا فاضلا عابدا سيدا مائة ألف درهم وكان معه ثمانية بنين فأعطي كل ولد عشرة آلاف .",
+          "amount_of_money_in_digits": "10000",
+          "currency_Arabic": "درهم",
+          "currency": "dirham",
+          "year_of_transaction_Arabic": "null",
+          "year_of_transaction_in_digits": "null",
+          "other_years_Arabic": [],
+          "other_years_in_digits": [],
+          "location_of_transaction_Arabic": "null",
+          "amount_of_item_in_transaction_Arabic": "null",
+          "payer_or_owner_Arabic": "يزيد",
+          "payer_or_owner_categories_controlled": [
+            "caliph"
+          ],
+          "payer_or_owner_categories_free": [
+            "caliph"
+          ],
+          "payee_Arabic": "كل ولد",
+          "payee_categories_controlled": [],
+          "payee_categories_free": [],
+          "money_paid_for_Arabic": "جوائزهم",
+          "reason_of_transaction": "financial reward/gift from the caliph to each son",
+          "reason_categories_controlled": [
+            "remuneration"
+          ],
+          "reason_categories_free": [
+            "gift",
+            "reward"
+          ],
+          "year_of_transaction_approximate_Arabic": "ثم دخلت سنة اثنتين وستين",
+          "year_of_transaction_approximate_in_digits": "62",
+          "year_evidence_type": "header",
+          "year_evidence_quote": "ثم دخلت سنة اثنتين وستين",
+          "year_review_required": false,
+          "year_review_reason": "null",
+          "place_of_transaction_approximate_Arabic": "الشام",
+          "place_evidence_type": "header",
+          "place_evidence_quote": "ذكر وفد أهل المدينة إلي الشام",
+          "place_review_required": false,
+          "place_review_reason": "null",
+          "year_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "year_of_transaction_approximate_LLM_knowledge_in_digits": "null",
+          "year_LLM_knowledge_evidence_type": "not_sent",
+          "year_LLM_knowledge_evidence_quote": "null",
+          "year_LLM_knowledge_confidence": "null",
+          "year_LLM_knowledge_reason": "null",
+          "place_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "place_LLM_knowledge_evidence_type": "not_sent",
+          "place_LLM_knowledge_evidence_quote": "null",
+          "place_LLM_knowledge_confidence": "null",
+          "place_LLM_knowledge_reason": "null",
+          "year_of_transaction_final_Arabic": "ثم دخلت سنة اثنتين وستين",
+          "year_of_transaction_final_in_digits": "62",
+          "year_of_transaction_final_source": "approximate",
+          "place_of_transaction_final_Arabic": "الشام",
+          "place_of_transaction_final_source": "approximate",
+          "place_of_transaction_final_Arabic_name": "الشام",
+          "place_of_transaction_final_Arabic_name_last_choice": "الشام",
+          "place_of_transaction_final_Arabic_name_last_choice_place": "al-Sham (Greater Syria)",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city": "Damascus",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_Arabic": "دمشق",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_basis": "region_representative",
+          "place_of_transaction_final_Arabic_name_last_choice_place_region": "al-Šām (Greater Syria)",
+          "place_of_transaction_final_Arabic_name_last_choice_place_explanations": "The selected place name is الشام, normalized as the historical region of al-Sham (Greater Syria). This preserves the supplied annotation and does not independently locate or verify the monetary event. The interpreted area is assigned to al-Šām (Greater Syria). Its fixed approved representative is Damascus (دمشق); Python applied the approved table after interpretation. This marker is a regional proxy. Damascus (دمشق) is the fixed representative of al-Šām (Greater Syria); the marker represents the area rather than an exact event location.",
+          "place_of_transaction_final_map_id": "DIMASHQ_363E335N_S"
+        },
+        {
+          "monetary_item_id": "0630IbnAthirCizzDin.Kamil.537357471642.ID0003",
+          "exact_phrase_in_text_Arabic": "فلما رجعوا قدموا المدينة كلهم إلا المنذر بن الزبير فإنه قدم العراق علي ابن زياد وكان يزيد قد اجازه بمائة ألف .",
+          "amount_of_money_in_digits": "100000",
+          "currency_Arabic": "null",
+          "currency": "null",
+          "year_of_transaction_Arabic": "null",
+          "year_of_transaction_in_digits": "null",
+          "other_years_Arabic": [],
+          "other_years_in_digits": [],
+          "location_of_transaction_Arabic": "null",
+          "amount_of_item_in_transaction_Arabic": "null",
+          "payer_or_owner_Arabic": "يزيد",
+          "payer_or_owner_categories_controlled": [
+            "caliph"
+          ],
+          "payer_or_owner_categories_free": [
+            "caliph"
+          ],
+          "payee_Arabic": "المنذر بن الزبير",
+          "payee_categories_controlled": [],
+          "payee_categories_free": [],
+          "money_paid_for_Arabic": "null",
+          "reason_of_transaction": "financial reward/gift from the caliph",
+          "reason_categories_controlled": [
+            "remuneration"
+          ],
+          "reason_categories_free": [
+            "gift",
+            "reward"
+          ],
+          "year_of_transaction_approximate_Arabic": "ثم دخلت سنة اثنتين وستين",
+          "year_of_transaction_approximate_in_digits": "62",
+          "year_evidence_type": "header",
+          "year_evidence_quote": "ثم دخلت سنة اثنتين وستين",
+          "year_review_required": false,
+          "year_review_reason": "null",
+          "place_of_transaction_approximate_Arabic": "الشام",
+          "place_evidence_type": "header",
+          "place_evidence_quote": "ذكر وفد أهل المدينة إلي الشام",
+          "place_review_required": false,
+          "place_review_reason": "null",
+          "year_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "year_of_transaction_approximate_LLM_knowledge_in_digits": "null",
+          "year_LLM_knowledge_evidence_type": "not_sent",
+          "year_LLM_knowledge_evidence_quote": "null",
+          "year_LLM_knowledge_confidence": "null",
+          "year_LLM_knowledge_reason": "null",
+          "place_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "place_LLM_knowledge_evidence_type": "not_sent",
+          "place_LLM_knowledge_evidence_quote": "null",
+          "place_LLM_knowledge_confidence": "null",
+          "place_LLM_knowledge_reason": "null",
+          "year_of_transaction_final_Arabic": "ثم دخلت سنة اثنتين وستين",
+          "year_of_transaction_final_in_digits": "62",
+          "year_of_transaction_final_source": "approximate",
+          "place_of_transaction_final_Arabic": "الشام",
+          "place_of_transaction_final_source": "approximate",
+          "place_of_transaction_final_Arabic_name": "الشام",
+          "place_of_transaction_final_Arabic_name_last_choice": "الشام",
+          "place_of_transaction_final_Arabic_name_last_choice_place": "al-Sham (Greater Syria)",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city": "Damascus",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_Arabic": "دمشق",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_basis": "region_representative",
+          "place_of_transaction_final_Arabic_name_last_choice_place_region": "al-Šām (Greater Syria)",
+          "place_of_transaction_final_Arabic_name_last_choice_place_explanations": "The selected place name is الشام, normalized as the historical region of al-Sham (Greater Syria). The supplied annotation is retained; other contextual place references do not replace it. The interpreted area is assigned to al-Šām (Greater Syria). Its fixed approved representative is Damascus (دمشق); Python applied the approved table after interpretation. This marker is a regional proxy. Damascus (دمشق) is the fixed representative of al-Šām (Greater Syria); the marker represents the area rather than an exact event location.",
+          "place_of_transaction_final_map_id": "DIMASHQ_363E335N_S"
+        },
+        {
+          "monetary_item_id": "0630IbnAthirCizzDin.Kamil.537357471642.ID0004",
+          "exact_phrase_in_text_Arabic": "وقال إنه قد أجازني بمائة ألف ولا يمنعني ما صنع بي أن أخبركم خبره وأصدقكم عنه .",
+          "amount_of_money_in_digits": "100000",
+          "currency_Arabic": "null",
+          "currency": "null",
+          "year_of_transaction_Arabic": "null",
+          "year_of_transaction_in_digits": "null",
+          "other_years_Arabic": [],
+          "other_years_in_digits": [],
+          "location_of_transaction_Arabic": "null",
+          "amount_of_item_in_transaction_Arabic": "null",
+          "payer_or_owner_Arabic": "يزيد",
+          "payer_or_owner_categories_controlled": [
+            "caliph"
+          ],
+          "payer_or_owner_categories_free": [
+            "caliph"
+          ],
+          "payee_Arabic": "المنذر بن الزبير",
+          "payee_categories_controlled": [],
+          "payee_categories_free": [],
+          "money_paid_for_Arabic": "null",
+          "reason_of_transaction": "financial reward/gift from the caliph",
+          "reason_categories_controlled": [
+            "remuneration"
+          ],
+          "reason_categories_free": [
+            "gift",
+            "reward"
+          ],
+          "year_of_transaction_approximate_Arabic": "ثم دخلت سنة اثنتين وستين",
+          "year_of_transaction_approximate_in_digits": "62",
+          "year_evidence_type": "header",
+          "year_evidence_quote": "ثم دخلت سنة اثنتين وستين",
+          "year_review_required": false,
+          "year_review_reason": "null",
+          "place_of_transaction_approximate_Arabic": "الشام",
+          "place_evidence_type": "header",
+          "place_evidence_quote": "ذكر وفد أهل المدينة إلي الشام",
+          "place_review_required": false,
+          "place_review_reason": "null",
+          "year_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "year_of_transaction_approximate_LLM_knowledge_in_digits": "null",
+          "year_LLM_knowledge_evidence_type": "not_sent",
+          "year_LLM_knowledge_evidence_quote": "null",
+          "year_LLM_knowledge_confidence": "null",
+          "year_LLM_knowledge_reason": "null",
+          "place_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "place_LLM_knowledge_evidence_type": "not_sent",
+          "place_LLM_knowledge_evidence_quote": "null",
+          "place_LLM_knowledge_confidence": "null",
+          "place_LLM_knowledge_reason": "null",
+          "year_of_transaction_final_Arabic": "ثم دخلت سنة اثنتين وستين",
+          "year_of_transaction_final_in_digits": "62",
+          "year_of_transaction_final_source": "approximate",
+          "place_of_transaction_final_Arabic": "الشام",
+          "place_of_transaction_final_source": "approximate",
+          "place_of_transaction_final_Arabic_name": "الشام",
+          "place_of_transaction_final_Arabic_name_last_choice": "الشام",
+          "place_of_transaction_final_Arabic_name_last_choice_place": "al-Sham (Greater Syria)",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city": "Damascus",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_Arabic": "دمشق",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_basis": "region_representative",
+          "place_of_transaction_final_Arabic_name_last_choice_place_region": "al-Šām (Greater Syria)",
+          "place_of_transaction_final_Arabic_name_last_choice_place_explanations": "The selected place name is الشام, normalized as the historical region of al-Sham (Greater Syria). This preserves the supplied annotation and does not independently locate or verify the monetary event. The interpreted area is assigned to al-Šām (Greater Syria). Its fixed approved representative is Damascus (دمشق); Python applied the approved table after interpretation. This marker is a regional proxy. Damascus (دمشق) is the fixed representative of al-Šām (Greater Syria); the marker represents the area rather than an exact event location.",
+          "place_of_transaction_final_map_id": "DIMASHQ_363E335N_S"
+        }
+      ]
+    }
+  },
+  "0676Nawawi.TahdhibAsma.896255661346": {
+    "cat": "BIO",
+    "head": {
+      "h1": "[القسم الأول: في الأسماء]",
+      "page_tag": "PageV01P218"
+    },
+    "id": "KEAZIQ",
+    "onom_full": "سعيد بن المسيب",
+    "onom_items": {
+      "ism": [
+        "سعيد"
+      ],
+      "nas": [
+        "المسيب"
+      ]
+    },
+    "txt": "سعيد بن المسيب ( 2 ) :\nتكرر فى المختصر ، والمهذب ، والوسيط . هو الإمام الجليل أبو محمد سعيد بن المسيب ابن حزن بن أبى وهب بن عمرو بن عائذ ، بالذال المعجمة ، ابن عمران بن مخزوم بن يقظة بن مرة بن كعب بن لؤى بن غالب القريشى المخزومى التابعى ، إمام التابعين . وأبوه المسيب ، وجده حزن صحابيان ، أسلما يوم فتح مكة ، ويقال : المسيب ، بفتح الياء وكسرها ، والفتح هو المشهور ، وحكى عنه أنه كان يكرهه ، ومذهب أهل المدينة الكسر .\nولد سعيد لسنتين مضتا من خلافة عمر بن الخطاب ، وقيل : لأربع سنين ، ورأى عمر وسمع منه ، ومن عثمان ، وعلى ، وسعد بن أبى وقاص ، وابن عباس ، وابن عمر ، وجبير ابن مطعم ، وعبد الله بن زيد بن عاصم ، وحكيم بن حزام ، وأبى هريرة ، ومعاوية ، وعبد الله بن عمرو بن العاص ، وأبى موسى الأشعرى ، وصفوان بن أمية ، وأبيه ، والمسور بن مخرمة ، وجابر بن عبد الله ، وأبى سعيد الخدرى ، وزيد بن ثابت ، وعثمان بن أبى العاص ، وعائشة ، وأم سلمة ، وغيرهم من الصحابة ، رضى الله عنهم أجمعين .\nروى عنه جماعات من أعلام التابعين ، منهم عطاء بن أبى رباح ،\nومحمد الباقر ، وعمرو بن دينار ، ويحيى الأنصارى ، والزهرى ، وأكثر عنه ، وخلائق غيرهم . واتفق العلماء على إمامته ، وجلالته ، وتقدمه على أهل عصره فى العلم ، والفضيلة ، ووجوه الخير .\nقال محمد بن يحيى بن حبان : كان رأس أهل المدينة فى دهره ، المقدم عليهم فى الفتوى سعيد بن المسيب ، ويقال له : فقيه الفقهاء . وقال قتادة : ما رأيت أحدا أعلم بحلال الله وحرامه من سعيد بن المسيب . وقال مكحول : طفت الأرض كلها فى طلب العلم ، فما لقيت أحدا أعلم من سعيد بن المسيب . وقال سليمان بن موسى : كان سعيد ابن المسيب أفقه التابعين .\nوروينا عن سعيد قال : كنت أرحل الأيام والليالى فى طلب الحديث الواحد . وقال على بن المدينى : لا أعلم أحدا فى التابعين أوسع علما من سعيد بن المسيب ، وإذا قال سعيد : مضت السنة ، فحسبك به . قال : وهو عند أجل التابعين . وقال أحمد بن حنبل : أفضل التابعين سعيد بن المسيب ، فقيل له : فعلقمة والأسود ، فقال : سعيد ، وعلقمة ، والأسود .\nوقال أبو طالب : قلت لأحمد بن حنبل : سعيد بن المسيب ؟ فقال : ومن مثل سعيد بن المسيب ، ثقة من أهل الخير ، قلت : فسعيد عن عمر حجة ؟ فقال : هو عندنا حجة ، قد رأى عمر وسمع منه ، إذا لم يقبل سعيد عن عمر ، فمن يقبل ؟ ! وقال يحيى بن معين : قد رأى عمر وكان صغيرا . وقال يحيى بن سعيد : كان سعيد بن المسيب لا يكاد يفتى فتيا ولا يقول شيئا إلا قال : اللهم سلمنى وسلم منى .\nوقال أبو حاتم : ليس فى التابعين أنبل من سعيد بن المسيب ، وهو أثبتهم فى أبى هريرة . قال الحافظ : كان أعلم الناس بحديث أبى هريرة سعيد بن المسيب ، وكان زوج بنت أبى هريرة . قال أحمد بن عبد الله : كان سعيد فقيها ، صالحا ، لا يأخذ العطاء ، له بضاعة أربعمائة دينار يتجر فيها فى الزيت . وروى البخارى فى تاريخه أن ابن المسيب حج أربعين حجة . وأقوال السلف والخلف متظاهرة على إمامته ، وجلالته ، وعظم محله فى العلم والدين .\nتوفى سنة ثلاث وتسعين ، وقيل : سنة أربع وتسعين ، وكان يقال لهذه السنة : سنة الفقهاء ؛ لكثرة من مات فيها من الفقهاء ، وقد ذكرنا مرارا أن سعيد بن المسيب أحد فقهاء المدينة السبعة ، وسبق بيانهم فى ترجمة خارجة بن زيد .\nوأما قول الإمام أحمد بن حنبل وغيره : أن سعيد بن المسيب أفضل التابعين ، فمرادهم أفضلهم فى علوم الشرع ، وإلا ففى صحيح مسلم عن عمر بن الخطاب ، رضى الله عنه ، قال : سمعت رسول الله - صلى الله عليه وسلم - يقول : “ إن خير التابعين رجل يقال له : أويس ، وكان به بياض ، فمروه فليستغفر لكم ” .\nوأما قول أصحابنا المتأخرين : مراسيل سعيد بن المسيب حجة عند الشافعى ، فليس على إطلاقه على المختار ، وإنما قال الشافعى ، إرسال ابن المسيب عندنا حسن . ولأصحابنا المتقدمين فيها وجهان مشهوران ، أحدهما : أنها حجة مطلقة ، قالوا : لأنها فتشت فوجدت مسندة . والثانى ، وهو الصحيح واختاره المحققون : أنها كغيرها من مراسيل كبار التابعين ، فإن اعتضدت بمسند أو بمرسل من جهة أخرى أو قول بعض الصحابة أو أكثر الفقهاء بعدهما ، كانت حجة عند الشافعى ، وإلا فلا ؛ لأنه وجد فيها ما ليس مسندا بحال ، كذا ذكره البيهقى ، والخطيب البغدادى ، وغيرهما من الحفاظ المتقنين .\nوقد بسطت القول فيه فى علوم الحديث ، ومقدمة شرح المهذب ، ومن غرائب ابن المسيب قوله : إن المطلقة ثلاثا تحل للأول بمجرد عقد الثانى من غير وطء ، وقال جميع العلماء بسواه : يشترط الوطء .",
+    "topo": [
+      {
+        "entity": "مكة",
+        "URI": "@MAKKA_398E213N_S@",
+        "cat": "X",
+        "count": 1
+      },
+      {
+        "entity": "المدينة",
+        "URI": "@MADINA_396E244N_S@",
+        "cat": "X",
+        "count": 1
+      }
+    ],
+    "min_date": 23,
+    "max_date": 93,
+    "birth": null,
+    "death": 93,
+    "same": [],
+    "context_added_from_neighboring_MIUs": false,
+    "ann": {
+      "monetary_info": [
+        {
+          "monetary_item_id": "0676Nawawi.TahdhibAsma.896255661346.ID0001",
+          "exact_phrase_in_text_Arabic": "قال أحمد بن عبد الله : كان سعيد فقيها ، صالحا ، لا يأخذ العطاء ، له بضاعة أربعمائة دينار يتجر فيها فى الزيت .",
+          "amount_of_money_in_digits": "400",
+          "currency_Arabic": "دينار",
+          "currency": "dinar",
+          "year_of_transaction_Arabic": "null",
+          "year_of_transaction_in_digits": "null",
+          "other_years_Arabic": [
+            "سنة ثلاث وتسعين",
+            "سنة أربع وتسعين"
+          ],
+          "other_years_in_digits": [
+            "93",
+            "94"
+          ],
+          "location_of_transaction_Arabic": "null",
+          "amount_of_item_in_transaction_Arabic": "null",
+          "payer_or_owner_Arabic": "سعيد بن المسيب",
+          "payer_or_owner_categories_controlled": [
+            "scholar"
+          ],
+          "payer_or_owner_categories_free": [
+            "jurist",
+            "hadith_scholar"
+          ],
+          "payee_Arabic": "null",
+          "payee_categories_controlled": [],
+          "payee_categories_free": [],
+          "money_paid_for_Arabic": "له بضاعة أربعمائة دينار يتجر فيها فى الزيت",
+          "reason_of_transaction": "personal trading capital used in oil trade",
+          "reason_categories_controlled": [
+            "wealth"
+          ],
+          "reason_categories_free": [
+            "trade_capital",
+            "business_investment"
+          ],
+          "year_of_transaction_approximate_Arabic": "سنة أربع وتسعين",
+          "year_of_transaction_approximate_in_digits": "94",
+          "year_evidence_type": "lifetime_proxy",
+          "year_evidence_quote": "توفى سنة ثلاث وتسعين ، وقيل : سنة أربع وتسعين",
+          "year_review_required": false,
+          "year_review_reason": "null",
+          "place_of_transaction_approximate_Arabic": "المدينة",
+          "place_evidence_type": "life_period",
+          "place_evidence_quote": "كان رأس أهل المدينة فى دهره",
+          "place_review_required": false,
+          "place_review_reason": "null",
+          "year_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "year_of_transaction_approximate_LLM_knowledge_in_digits": "null",
+          "year_LLM_knowledge_evidence_type": "not_sent",
+          "year_LLM_knowledge_evidence_quote": "null",
+          "year_LLM_knowledge_confidence": "null",
+          "year_LLM_knowledge_reason": "null",
+          "place_of_transaction_approximate_LLM_knowledge_Arabic": "null",
+          "place_LLM_knowledge_evidence_type": "not_sent",
+          "place_LLM_knowledge_evidence_quote": "null",
+          "place_LLM_knowledge_confidence": "null",
+          "place_LLM_knowledge_reason": "null",
+          "year_of_transaction_final_Arabic": "سنة أربع وتسعين",
+          "year_of_transaction_final_in_digits": "94",
+          "year_of_transaction_final_source": "approximate",
+          "place_of_transaction_final_Arabic": "المدينة",
+          "place_of_transaction_final_source": "approximate",
+          "place_of_transaction_final_Arabic_name": "المدينة",
+          "place_of_transaction_final_Arabic_name_last_choice": "المدينة",
+          "place_of_transaction_final_Arabic_name_last_choice_place": "Medina",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city": "al-Madīnaŧ",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_Arabic": "المدينة",
+          "place_of_transaction_final_Arabic_name_last_choice_place_city_basis": "same_city",
+          "place_of_transaction_final_Arabic_name_last_choice_place_region": "Jazīraŧ al-ʿarab",
+          "place_of_transaction_final_Arabic_name_last_choice_place_explanations": "The selected place name المدينة is normalized as Medina, a directly named historical city. This normalization identifies the place name and does not independently verify a transaction there. المدينة is identified as Medina, matching the al-Madīnaŧ candidate and its listed Arabic aliases.",
+          "place_of_transaction_final_map_id": "MADINA_396E244N_S"
+        }
+      ]
+    }
+  }
+}

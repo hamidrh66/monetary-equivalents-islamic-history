@@ -1,0 +1,31 @@
+{
+  "synthetic-record-001": {
+    "head": {"h1": "مثال مصطنع لا يمثل مصدرا تاريخيا", "page_tag": "DEMO"},
+    "txt": "هذا مثال مصطنع للاختبار. وفي سنة ثلاث وعشرين دفع الرجل عشرة دراهم. وفي سنة ثلاث وعشرين ومائة دفع عشرين درهما. ثم دفع خمسة دراهم في وقت غير معلوم.",
+    "ann": {
+      "monetary_info": [
+        {
+          "monetary_item_id": "synthetic-item-001",
+          "exact_phrase_in_text_Arabic": "دفع الرجل عشرة دراهم",
+          "amount_of_money_in_digits": "10",
+          "currency_Arabic": "درهم",
+          "year_of_transaction_final_Arabic": "سنة ثلاث وعشرين",
+          "year_of_transaction_final_in_digits": "23",
+          "preserved_example_field": "This field and the ID must be preserved."
+        },
+        {
+          "monetary_item_id": "synthetic-item-002",
+          "exact_phrase_in_text_Arabic": "دفع عشرين درهما",
+          "year_of_transaction_final_Arabic": "سنة ثلاث وعشرين ومائة",
+          "year_of_transaction_final_in_digits": "123"
+        },
+        {
+          "monetary_item_id": "synthetic-item-003",
+          "exact_phrase_in_text_Arabic": "دفع خمسة دراهم",
+          "year_of_transaction_final_Arabic": "null",
+          "year_of_transaction_final_in_digits": "null"
+        }
+      ]
+    }
+  }
+}
